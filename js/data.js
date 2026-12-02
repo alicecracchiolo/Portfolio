@@ -277,7 +277,7 @@
       desc: L("Strategia, contenuti e organizzazione per i profili di Eloderma, Nanì, Sweet Home, Sweet Care e Mhuar Profumi.",
         "Strategy, content and organization for the Eloderma, Nanì, Sweet Home, Sweet Care and Mhuar Profumi profiles."),
       secondary: L("Social Media Manager · da novembre 2026", "Social Media Manager · since November 2026"),
-      skills: ["Social Media Management", "Content Strategy", "Brand Positioning", "Editorial Planning", "Workflow Design", "Competitor & Influencer Monitoring"],
+      skills: ["Social Media Management", "Content Strategy", "Brand Positioning", "Editorial Planning", "Influencer Marketing", "Workflow Design", "Competitor & Influencer Monitoring"],
       question: L("Come racconti cinque brand diversi senza perderne nessuno?", "How do you tell five different brands' stories without losing any of them?"),
       meta: L("Suarez Company · da novembre 2026 · Eloderma, Nanì, Sweet Home, Sweet Care, Mhuar Profumi",
         "Suarez Company · since November 2026 · Eloderma, Nanì, Sweet Home, Sweet Care, Mhuar Profumi"),
@@ -291,7 +291,8 @@
         /* --- I profili: una strategia per ognuno --- */
         { type: "text", kicker: L("I profili", "The profiles"), title: L("Una strategia per ogni profilo.", "A strategy for every profile."), paras: [
           L("Prima di pubblicare ho deciso come raccontare ciascun brand: cosa deve comunicare, con quale tono e con quale linguaggio visivo. Qui sotto, come sono cambiati i profili.",
-            "Before publishing anything, I decided how to tell each brand's story: what it needs to say, in what tone and with what visual language. Below, how the profiles have changed.")
+            "Before publishing anything, I decided how to tell each brand's story: what it needs to say, in what tone and with what visual language. Below, how the profiles have changed."),
+          L("Una scelta vale per tutti: meno prodotti, raccontati meglio.", "One choice applies to all of them: fewer products, told better.")
         ] },
         // TODO: strategia di Eloderma (in attesa del racconto di Alice) e screenshot SZ-01/SZ-02
         { type: "text", title: "Eloderma", paras: [] },
@@ -299,8 +300,15 @@
           { code: "SZ-01", desc: L("Eloderma · feed prima", "Eloderma · feed before"), caption: L("Prima", "Before"), src: "assets/suarez/eloderma-prima.webp" },
           { code: "SZ-02", desc: L("Eloderma · feed dopo", "Eloderma · feed after"), caption: L("Dopo", "After"), src: "assets/suarez/eloderma-dopo.webp" }
         ] },
-        // TODO: strategia di Nanì (in attesa del racconto di Alice) e screenshot SZ-03/SZ-04
-        { type: "text", title: "Nanì", paras: [] },
+        // TODO: screenshot SZ-03/SZ-04
+        { type: "text", title: "Nanì", paras: [
+          L("Per Nanì ho spinto il profilo verso un'identità più giovane e bubbly: tanto rosa, un'estetica un po' brat e un tono di voce simpatico. Un brand economico che però può essere relatable per tutti, dai 15 ai 60 anni.",
+            "For Nanì I pushed the profile toward a younger, bubblier identity: lots of pink, a slightly brat aesthetic and a playful tone of voice. An affordable brand that can still feel relatable to everyone, from 15 to 60."),
+          L("In questo momento il focus è la collezione di Natale: poche fragranze scelte invece di tutto il catalogo, raccontate alternando video e grafiche pop, divertenti ed emozionali.",
+            "Right now the focus is the Christmas collection: a few selected fragrances instead of the whole range, told through a mix of videos and pop graphics that are fun and emotional."),
+          L("Per il lancio di Natale è partito anche l'influencer marketing: abbiamo inviato i prodotti a diversi influencer e la risposta è stata molto positiva, con persone che chiedono di collaborare e clienti che raccontano di trovarsi bene con i prodotti.",
+            "Influencer marketing kicked off for the Christmas launch too: we sent products to a number of influencers and the response has been very positive, with people asking to collaborate and customers saying how much they like the products.")
+        ] },
         { type: "images", layout: "pair", ratio: "4/5", items: [
           { code: "SZ-03", desc: L("Nanì · feed prima", "Nanì · feed before"), caption: L("Prima", "Before"), src: "assets/suarez/nani-prima.webp" },
           { code: "SZ-04", desc: L("Nanì · feed dopo", "Nanì · feed after"), caption: L("Dopo", "After"), src: "assets/suarez/nani-dopo.webp" }
