@@ -276,11 +276,11 @@
       hook: L("15 ordini e-commerce dalla prima campagna di Black Friday", "15 online orders from the first Black Friday campaign"),
       desc: L("Strategia, contenuti e organizzazione per i profili di Eloderma, Nanì, Sweet Home, Sweet Car e Mhuar Profumi.",
         "Strategy, content and organization for the Eloderma, Nanì, Sweet Home, Sweet Car and Mhuar Profumi profiles."),
-      secondary: L("Social Media Manager · da novembre 2026", "Social Media Manager · since November 2026"),
-      skills: ["Social Media Management", "Content Strategy", "Brand Positioning", "Editorial Planning", "Influencer Marketing", "Workflow Design", "Competitor & Influencer Monitoring"],
+      secondary: L("Social Media Strategist · da novembre 2026", "Social Media Strategist · since November 2026"),
+      skills: ["Social Media Strategy", "Content Strategy", "Brand Positioning", "Graphic Design", "Video", "Influencer Marketing", "AI & Automation", "Email Marketing", "LinkedIn B2B", "Workflow Design"],
       question: L("Come racconti cinque brand diversi senza perderne nessuno?", "How do you tell five different brands' stories without losing any of them?"),
-      meta: L("Suarez Company · da novembre 2026 · Eloderma, Nanì, Sweet Home, Sweet Car, Mhuar Profumi",
-        "Suarez Company · since November 2026 · Eloderma, Nanì, Sweet Home, Sweet Car, Mhuar Profumi"),
+      meta: L("Social Media Strategist · Suarez Company · da novembre 2026 · Eloderma, Nanì, Sweet Home, Sweet Car, Mhuar Profumi",
+        "Social Media Strategist · Suarez Company · since November 2026 · Eloderma, Nanì, Sweet Home, Sweet Car, Mhuar Profumi"),
       intro: [
         L("A novembre ho iniziato a seguire cinque profili social di Suarez Company, ognuno con prodotti, pubblico e personalità diversi.",
           "In November I started managing five Suarez Company social profiles, each with its own products, audience and personality."),
@@ -295,6 +295,16 @@
         ] },
         { type: "highlight", html: L("Lanciata venerdì 27 novembre e sponsorizzata per poco tempo: <em>15 ordini sull'e-commerce.</em>",
           "Launched on Friday, November 27 and promoted for just a short time: <em>15 orders on the online store.</em>") },
+
+        /* --- Da sola, dall'idea alla pubblicazione --- */
+        { type: "text", kicker: L("Come lavoro", "How I work"), title: L("Dall'idea alla pubblicazione, da sola.", "From idea to publishing, on my own."), paras: [
+          L("Su questi profili lavoro praticamente da sola: penso la strategia, faccio le grafiche e i video. Per riuscire a seguire tutto uso molto l'intelligenza artificiale e sto costruendo delle automazioni che rendano il lavoro più veloce.",
+            "I work on these profiles almost entirely on my own: I plan the strategy, design the graphics and make the videos. To keep up with everything I rely heavily on AI, and I'm building automations to make the work faster.")
+        ] },
+        { type: "list", kicker: L("Oltre ai social", "Beyond social"), items: [
+          ["Email marketing", L("Sto lavorando a un'automazione per le email.", "I'm working on an email automation.")],
+          ["LinkedIn", L("Curo anche la parte B2B, soprattutto per Mhuar.", "I also handle the B2B side, especially for Mhuar.")]
+        ] },
 
         /* --- I profili: una strategia per ognuno --- */
         { type: "text", kicker: L("I profili", "The profiles"), title: L("Una strategia per ogni profilo.", "A strategy for every profile."), paras: [
@@ -409,7 +419,7 @@
       desc: L("Strategia e contenuti in inglese per Mhuar, la linea di profumi luxury di Suarez Company: un percorso che va dalla sensazione al prodotto.",
         "Strategy and English-language content for Mhuar, Suarez Company's luxury fragrance line: a journey from feeling to product."),
       secondary: L("Suarez Company · da novembre 2026", "Suarez Company · since November 2026"),
-      skills: ["Luxury Brand Storytelling", "Content Strategy", "Creative Direction", "Copywriting (EN)", "Video", "Influencer Marketing"],
+      skills: ["Luxury Brand Storytelling", "Content Strategy", "Creative Direction", "Copywriting (EN)", "Video", "Influencer Marketing", "LinkedIn B2B"],
       question: L("Come racconti un profumo che non si può annusare?", "How do you tell the story of a fragrance no one can smell?"),
       meta: L("Suarez Company · linea luxury · e-commerce dedicato · contenuti in inglese · da novembre 2026",
         "Suarez Company · luxury line · dedicated online store · English-language content · since November 2026"),
@@ -443,7 +453,9 @@
         ] },
         { type: "text", kicker: "Influencer marketing", title: L("Il prossimo capitolo.", "The next chapter."), paras: [
           L("Per Mhuar l'influencer marketing è più importante e complesso che per gli altri profili: gli influencer saranno coinvolti anche nelle fiere a cui il brand partecipa. È la parte su cui sto lavorando adesso.",
-            "For Mhuar, influencer marketing matters more and is more complex than for the other profiles: influencers will also be involved in the trade fairs the brand attends. It's what I'm working on right now.")
+            "For Mhuar, influencer marketing matters more and is more complex than for the other profiles: influencers will also be involved in the trade fairs the brand attends. It's what I'm working on right now."),
+          L("Accanto a Instagram curo anche LinkedIn, per la parte B2B del brand.",
+            "Alongside Instagram I also run LinkedIn, for the brand's B2B side.")
         ] },
         // TODO: feed prima/dopo (MH-04/MH-05)
         { type: "images", layout: "pair", ratio: "4/5", kicker: L("Il feed", "The feed"), items: [
