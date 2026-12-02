@@ -294,8 +294,8 @@
             "I work almost entirely on my own: from strategy to graphics to video. To keep up with five profiles I rely heavily on AI, and I'm building automations that save me time.")
         ] },
         { type: "list", kicker: L("Oltre ai social", "Beyond social"), items: [
-          ["Email marketing", L("Sto lavorando a un'automazione per le email.", "I'm working on an email automation.")],
-          ["LinkedIn", L("Curo anche la parte B2B, soprattutto per Mhuar.", "I also handle the B2B side, especially for Mhuar.")]
+          ["Email marketing", L("Automazione delle comunicazioni email, in sviluppo.", "Automated email communication, in development.")],
+          ["LinkedIn", L("Comunicazione B2B, in particolare per Mhuar.", "B2B communication, especially for Mhuar.")]
         ] },
 
         /* --- Black Friday: il primo obiettivo --- */
@@ -430,8 +430,8 @@
       intro: [
         L("Mhuar è la linea di profumi di alto livello di Suarez: fragranze da circa 150 €, un e-commerce dedicato e un pubblico internazionale. Per questo tutti i contenuti sono in inglese.",
           "Mhuar is Suarez's high-end fragrance line: perfumes at around €150, a dedicated online store and an international audience. That's why all the content is in English."),
-        L("La richiesta era raccontare meglio la collezione attuale, ispirata al mondo arabo. Ho costruito una strategia che accompagna chi guarda dalla sensazione al prodotto.",
-          "The brief was to tell the current collection, inspired by the Arab world, in a better way. I built a strategy that takes the viewer from feeling to product.")
+        L("Il brief: raccontare meglio la collezione attuale, ispirata al mondo arabo. La mia risposta è un percorso in tre tappe, che porta chi guarda dalla sensazione al prodotto.",
+          "The brief: tell the current collection, inspired by the Arab world, in a better way. My answer is a three-step journey that takes the viewer from feeling to product.")
       ],
       blocks: [
         { type: "text", kicker: L("Il concept", "The concept"), title: L("Tre contenuti per ogni profumo.", "Three pieces of content for every fragrance."), paras: [
@@ -455,15 +455,13 @@
           { code: "MH-02", desc: L("Carosello · la piramide olfattiva", "Carousel · the olfactory pyramid"), src: "assets/mhuar/carosello.webp" },
           { code: "MH-03", desc: L("Statica · il prodotto nel suo mondo", "Still · the product in its world"), src: "assets/mhuar/statica.webp" }
         ] },
-        { type: "text", kicker: L("Il calendario", "The calendar"), title: L("Sei fragranze, una pausa per Natale.", "Six fragrances, a pause for Christmas."), paras: [
-          L("Il racconto è partito dalle prime tre fragranze: Darak, Najhar e Calide. Nella settimana di Natale, dal 20 al 25 dicembre, si ferma per sei post dedicati alle feste, visti con gli occhi di Mhuar. Poi riparte con le altre tre, per raccontarle tutte.",
-            "The story started with the first three fragrances: Darak, Najhar and Calide. During Christmas week, December 20 to 25, it pauses for six holiday posts seen through Mhuar's eyes. Then it picks up again with the other three, so every fragrance gets its turn.")
+        { type: "text", kicker: L("Il piano editoriale", "The editorial plan"), title: L("Una fragranza alla volta.", "One fragrance at a time."), paras: [
+          L("Il piano segue le fragranze una per una: prima Darak, Najhar e Calide, poi una pausa dal 20 al 25 dicembre con sei contenuti dedicati al Natale, sempre nel linguaggio di Mhuar, e infine le altre tre.",
+            "The plan follows the fragrances one by one: first Darak, Najhar and Calide, then a pause from December 20 to 25 with six Christmas posts, still in Mhuar's language, and finally the other three.")
         ] },
-        { type: "text", kicker: "Influencer marketing", title: L("Il prossimo capitolo.", "The next chapter."), paras: [
-          L("Per Mhuar l'influencer marketing è più importante e complesso che per gli altri profili: gli influencer saranno coinvolti anche nelle fiere a cui il brand partecipa. È la parte su cui sto lavorando adesso.",
-            "For Mhuar, influencer marketing matters more and is more complex than for the other profiles: influencers will also be involved in the trade fairs the brand attends. It's what I'm working on right now."),
-          L("Accanto a Instagram curo anche LinkedIn, per la parte B2B del brand.",
-            "Alongside Instagram I also run LinkedIn, for the brand's B2B side.")
+        { type: "list", kicker: L("Oltre al feed", "Beyond the feed"), items: [
+          ["Influencer marketing", L("Strategia in sviluppo, con creator coinvolti anche nelle fiere di settore a cui partecipa il brand.", "Strategy in development, with creators also involved in the trade fairs the brand attends.")],
+          ["LinkedIn", L("Comunicazione B2B del brand.", "The brand's B2B communication.")]
         ] },
         // TODO: feed prima/dopo (MH-04/MH-05)
         { type: "images", layout: "pair", ratio: "4/5", kicker: L("Il feed", "The feed"), items: [
