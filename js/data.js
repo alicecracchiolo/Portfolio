@@ -294,8 +294,18 @@
             "Before publishing anything, I decided how to tell each brand's story: what it needs to say, in what tone and with what visual language. Below, how the profiles have changed."),
           L("Una scelta vale per tutti: meno prodotti, raccontati meglio.", "One choice applies to all of them: fewer products, told better.")
         ] },
-        // TODO: strategia di Eloderma (in attesa del racconto di Alice) e screenshot SZ-01/SZ-02
-        { type: "text", title: "Eloderma", paras: [] },
+        // TODO: screenshot SZ-01/SZ-02
+        { type: "text", title: "Eloderma", paras: [
+          L("All'inizio il feed di Eloderma era un insieme di prodotti senza una vera linea: tante referenze, con grafiche e mondi visivi diversi tra loro. Ho deciso di raccoglierle in sottogruppi e di dedicare sei post a ciascuno: le creme corpo, i bagnoschiuma e gli shampoo della linea Eloderma Classic, la linea più professionale Eloderma by ProViv. Accanto, i post per il Natale.",
+            "At first Eloderma's feed was a mix of products with no real direction: lots of items, each with its own graphics and visual world. I grouped them into sub-ranges and gave each one six posts: the body creams, the Eloderma Classic shower gels and shampoos, and the more professional Eloderma by ProViv line. Alongside them, the Christmas posts."),
+          L("Il tono è quello di “una mamma per amica”: calore e familiarità, come una ragazza che chiede consigli a casa. «La mamma aveva ragione quando mi diceva di mettere sempre la crema corpo.» Anche la linea shower da uomo parla con la stessa vicinanza, con il suo stile.",
+            "The tone is that of a “mom who's also your best friend”: warmth and familiarity, like a girl asking for advice at home. “Mom was right when she told me to always put on body cream.” The men's shower line speaks with the same closeness, in its own style.")
+        ] },
+        { type: "list", kicker: L("Non solo prodotto", "Not just product"), items: [
+          [L("Informativi", "Informative"), L("Come prendersi cura dei capelli, come si usa un prodotto e a cosa serve.", "How to care for your hair, how to use a product and what it's for.")],
+          [L("Relatable", "Relatable"), L("Post pensati per essere condivisi, come i buoni propositi per il 2027: farsi la doccia con calma.", "Posts made to be shared, like the 2027 resolutions: take your time in the shower.")],
+          [L("Estetici", "Aesthetic"), L("Immagini che fanno respirare il feed e danno a ogni linea il suo mondo.", "Images that let the feed breathe and give each line its own world.")]
+        ] },
         { type: "images", layout: "pair", ratio: "4/5", items: [
           { code: "SZ-01", desc: L("Eloderma · feed prima", "Eloderma · feed before"), caption: L("Prima", "Before"), src: "assets/suarez/eloderma-prima.webp" },
           { code: "SZ-02", desc: L("Eloderma · feed dopo", "Eloderma · feed after"), caption: L("Dopo", "After"), src: "assets/suarez/eloderma-dopo.webp" }
