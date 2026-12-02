@@ -441,15 +441,19 @@
           [L("Statica", "Still"), L("Il profumo nel suo ambiente, finalmente ben visibile, con una frase d'impatto.", "The fragrance in its setting, finally in full view, with a striking line.")]
         ] },
         { type: "highlight", html: L("Prima lo senti. <em>Solo alla fine lo vedi.</em>", "First you feel it. <em>Only at the end do you see it.</em>") },
-        // TODO: i tre contenuti di una fragranza (MH-01..MH-03); il reel diventerà un video quando arriva
-        { type: "images", layout: "trio", ratio: "4/5", items: [
-          { code: "MH-01", desc: L("Reel · la sensazione", "Reel · the feeling"), src: "assets/mhuar/reel.webp" },
+        // i reel della sensazione: partono muti quando entrano nello schermo, al clic si aprono con l'audio
+        { type: "gallery", vertical: true, items: [
+          { src: "assets/mhuar/darak-reel.mp4", poster: "assets/mhuar/darak-reel.webp" },
+          { src: "assets/mhuar/najhar-reel.mp4", poster: "assets/mhuar/najhar-reel.webp" }
+        ] },
+        // TODO: carosello e statica di una fragranza (MH-02, MH-03)
+        { type: "images", layout: "pair", ratio: "4/5", items: [
           { code: "MH-02", desc: L("Carosello · la piramide olfattiva", "Carousel · the olfactory pyramid"), src: "assets/mhuar/carosello.webp" },
           { code: "MH-03", desc: L("Statica · il prodotto nel suo mondo", "Still · the product in its world"), src: "assets/mhuar/statica.webp" }
         ] },
         { type: "text", kicker: L("Il calendario", "The calendar"), title: L("Sei fragranze, una pausa per Natale.", "Six fragrances, a pause for Christmas."), paras: [
-          L("Il racconto è partito dalle prime tre fragranze: Darak, Najar e Khalida. Nella settimana di Natale, dal 20 al 25 dicembre, si ferma per sei post dedicati alle feste, visti con gli occhi di Mhuar. Poi riparte con le altre tre, per raccontarle tutte.",
-            "The story started with the first three fragrances: Darak, Najar and Khalida. During Christmas week, December 20 to 25, it pauses for six holiday posts seen through Mhuar's eyes. Then it picks up again with the other three, so every fragrance gets its turn.")
+          L("Il racconto è partito dalle prime tre fragranze: Darak, Najhar e Khalida. Nella settimana di Natale, dal 20 al 25 dicembre, si ferma per sei post dedicati alle feste, visti con gli occhi di Mhuar. Poi riparte con le altre tre, per raccontarle tutte.",
+            "The story started with the first three fragrances: Darak, Najhar and Khalida. During Christmas week, December 20 to 25, it pauses for six holiday posts seen through Mhuar's eyes. Then it picks up again with the other three, so every fragrance gets its turn.")
         ] },
         { type: "text", kicker: "Influencer marketing", title: L("Il prossimo capitolo.", "The next chapter."), paras: [
           L("Per Mhuar l'influencer marketing è più importante e complesso che per gli altri profili: gli influencer saranno coinvolti anche nelle fiere a cui il brand partecipa. È la parte su cui sto lavorando adesso.",
