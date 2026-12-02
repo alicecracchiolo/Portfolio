@@ -359,11 +359,10 @@
           { code: "SZ-07", desc: L("Sweet Car · feed prima", "Sweet Car · feed before"), caption: L("Prima", "Before"), src: "assets/suarez/sweet-car-prima.webp" },
           { code: "SZ-08", desc: L("Sweet Car · feed dopo", "Sweet Car · feed after"), caption: L("Dopo", "After"), src: "assets/suarez/sweet-car-dopo.webp" }
         ] },
-        // TODO: strategia di Mhuar Profumi (in attesa del racconto di Alice) e screenshot SZ-09/SZ-10
-        { type: "text", title: "Mhuar Profumi", paras: [] },
-        { type: "images", layout: "pair", ratio: "4/5", items: [
-          { code: "SZ-09", desc: L("Mhuar Profumi · feed prima", "Mhuar Profumi · feed before"), caption: L("Prima", "Before"), src: "assets/suarez/mhuar-prima.webp" },
-          { code: "SZ-10", desc: L("Mhuar Profumi · feed dopo", "Mhuar Profumi · feed after"), caption: L("Dopo", "After"), src: "assets/suarez/mhuar-dopo.webp" }
+        { type: "text", title: "Mhuar Profumi", paras: [
+          L("Mhuar è la linea di profumi luxury di Suarez, con un e-commerce e un pubblico internazionale tutti suoi. Per questo ha un progetto dedicato.",
+            "Mhuar is Suarez's luxury fragrance line, with its own online store and international audience. That's why it has a project of its own."),
+          '<a class="cb-link" href="#" data-next="mhuar" data-cursor="apri">' + L("Guarda il progetto Mhuar", "See the Mhuar project") + " →</a>"
         ] },
 
         /* --- Il sistema --- */
@@ -394,6 +393,68 @@
         title: L("Lavoro in corso.<br>I risultati arriveranno.", "Work in progress.<br>Results are on the way."),
         text: L("Ho iniziato a novembre: oltre al primo risultato del Black Friday, per ora posso mostrare le scelte e il sistema che le tiene insieme. Gli altri numeri li aggiungerò qui appena ci saranno.",
           "I started in November: besides the first Black Friday result, for now I can show the choices and the system that holds them together. I'll add the other numbers here as soon as they're in.")
+      }
+    },
+    /* Mhuar: la linea luxury di Suarez, seguita da novembre 2026. Le immagini usano il segnaposto (ph). */
+    {
+      id: "mhuar",
+      name: "Mhuar",
+      tag: "Luxury Fragrance · Content Strategy",
+      color: "#1f1a17",
+      ink: "#efe3cf",
+      // TODO: copertina MH-00
+      cover: { fit: "photo", ph: { code: "MH-00", desc: L("Copertina Mhuar", "Mhuar cover"), src: "assets/mhuar/cover.webp" } },
+      title: L("Far sentire un profumo, prima di mostrarlo.", "Making you feel a fragrance before you see it."),
+      hook: L("6 fragranze, 3 contenuti per ognuna", "6 fragrances, 3 pieces of content each"),
+      desc: L("Strategia e contenuti in inglese per Mhuar, la linea di profumi luxury di Suarez Company: un percorso che va dalla sensazione al prodotto.",
+        "Strategy and English-language content for Mhuar, Suarez Company's luxury fragrance line: a journey from feeling to product."),
+      secondary: L("Suarez Company · da novembre 2026", "Suarez Company · since November 2026"),
+      skills: ["Luxury Brand Storytelling", "Content Strategy", "Creative Direction", "Copywriting (EN)", "Video", "Influencer Marketing"],
+      question: L("Come racconti un profumo che non si può annusare?", "How do you tell the story of a fragrance no one can smell?"),
+      meta: L("Suarez Company · linea luxury · e-commerce dedicato · contenuti in inglese · da novembre 2026",
+        "Suarez Company · luxury line · dedicated online store · English-language content · since November 2026"),
+      intro: [
+        L("Mhuar è la linea di profumi di alto livello di Suarez: fragranze da circa 150 €, un e-commerce dedicato e un pubblico internazionale. Per questo tutti i contenuti sono in inglese.",
+          "Mhuar is Suarez's high-end fragrance line: perfumes at around €150, a dedicated online store and an international audience. That's why all the content is in English."),
+        L("La richiesta era raccontare meglio la collezione attuale, ispirata al mondo arabo. Ho costruito una strategia che accompagna chi guarda dalla sensazione al prodotto.",
+          "The brief was to tell the current collection, inspired by the Arab world, in a better way. I built a strategy that takes the viewer from feeling to product.")
+      ],
+      blocks: [
+        { type: "text", kicker: L("Il concept", "The concept"), title: L("Tre contenuti per ogni profumo.", "Three pieces of content for every fragrance."), paras: [
+          L("La collezione ha sei fragranze, e ognuna ha tre post che seguono un percorso: prima la sensazione, poi l'odore, infine il prodotto.",
+            "The collection has six fragrances, and each one gets three posts that follow a path: first the feeling, then the scent, and finally the product.")
+        ] },
+        { type: "steps", items: [L("La sensazione", "The feeling"), L("La piramide olfattiva", "The olfactory pyramid"), L("Il prodotto nel suo mondo", "The product in its world")] },
+        { type: "list", items: [
+          ["Reel", L("Cinematografico, come una pubblicità: racconta le sensazioni che dà indossare il profumo, senza mai mostrarlo.", "Cinematic, like an ad: it conveys how wearing the fragrance feels, without ever showing the bottle.")],
+          [L("Carosello", "Carousel"), L("La piramide olfattiva, raccontata in modo emozionale invece che con il solito schema.", "The olfactory pyramid, told emotionally instead of with the usual diagram.")],
+          [L("Statica", "Still"), L("Il profumo nel suo ambiente, finalmente ben visibile, con una frase d'impatto.", "The fragrance in its setting, finally in full view, with a striking line.")]
+        ] },
+        { type: "highlight", html: L("Prima lo senti. <em>Solo alla fine lo vedi.</em>", "First you feel it. <em>Only at the end do you see it.</em>") },
+        // TODO: i tre contenuti di una fragranza (MH-01..MH-03); il reel diventerà un video quando arriva
+        { type: "images", layout: "trio", ratio: "4/5", items: [
+          { code: "MH-01", desc: L("Reel · la sensazione", "Reel · the feeling"), src: "assets/mhuar/reel.webp" },
+          { code: "MH-02", desc: L("Carosello · la piramide olfattiva", "Carousel · the olfactory pyramid"), src: "assets/mhuar/carosello.webp" },
+          { code: "MH-03", desc: L("Statica · il prodotto nel suo mondo", "Still · the product in its world"), src: "assets/mhuar/statica.webp" }
+        ] },
+        { type: "text", kicker: L("Il calendario", "The calendar"), title: L("Sei fragranze, una pausa per Natale.", "Six fragrances, a pause for Christmas."), paras: [
+          L("Il racconto è partito dalle prime tre fragranze: Darak, Najar e Khalida. Nella settimana di Natale, dal 20 al 25 dicembre, si ferma per sei post dedicati alle feste, visti con gli occhi di Mhuar. Poi riparte con le altre tre, per raccontarle tutte.",
+            "The story started with the first three fragrances: Darak, Najar and Khalida. During Christmas week, December 20 to 25, it pauses for six holiday posts seen through Mhuar's eyes. Then it picks up again with the other three, so every fragrance gets its turn.")
+        ] },
+        { type: "text", kicker: "Influencer marketing", title: L("Il prossimo capitolo.", "The next chapter."), paras: [
+          L("Per Mhuar l'influencer marketing è più importante e complesso che per gli altri profili: gli influencer saranno coinvolti anche nelle fiere a cui il brand partecipa. È la parte su cui sto lavorando adesso.",
+            "For Mhuar, influencer marketing matters more and is more complex than for the other profiles: influencers will also be involved in the trade fairs the brand attends. It's what I'm working on right now.")
+        ] },
+        // TODO: feed prima/dopo (MH-04/MH-05)
+        { type: "images", layout: "pair", ratio: "4/5", kicker: L("Il feed", "The feed"), items: [
+          { code: "MH-04", desc: L("Mhuar · feed prima", "Mhuar · feed before"), caption: L("Prima", "Before"), src: "assets/mhuar/prima.webp" },
+          { code: "MH-05", desc: L("Mhuar · feed dopo", "Mhuar · feed after"), caption: L("Dopo", "After"), src: "assets/mhuar/dopo.webp" }
+        ] }
+      ],
+      closing: {
+        title: L("Un profumo si racconta<br>con quello che fa sentire.", "A fragrance is told<br>through how it makes you feel."),
+        text: L("Il progetto è appena partito: i risultati li aggiungerò qui appena ci saranno.",
+          "The project has just started: I'll add the results here as soon as they're in.")
       }
     },
     {
