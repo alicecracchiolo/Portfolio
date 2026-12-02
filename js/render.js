@@ -140,7 +140,8 @@
         // layout "pair"/"trio": affiancate su 2 o 3 colonne (una sotto l'altra su mobile); altrimenti scorrono come le gallerie
         if (archive) return "";
         var figs = b.items.map(function (ph) {
-          return '<figure class="ph-fig" data-kind="img" data-src="' + ph.src + '">' + phHTML({ code: ph.code, desc: ph.desc, src: ph.src, alt: ph.alt, ratio: b.ratio }) + "</figure>";
+          return '<figure class="ph-fig" data-kind="img" data-src="' + ph.src + '">' + phHTML({ code: ph.code, desc: ph.desc, src: ph.src, alt: ph.alt, ratio: b.ratio }) +
+            (ph.caption ? '<figcaption class="ph-cap">' + ph.caption + "</figcaption>" : "") + "</figure>";
         }).join("");
         h = '<section class="cb">' + kicker + (b.layout === "pair" || b.layout === "trio"
           ? '<div class="cb-pair' + (b.layout === "trio" ? " trio" : "") + '">' + figs + "</div>"

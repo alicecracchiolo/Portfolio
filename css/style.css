@@ -3202,6 +3202,14 @@ html.is-grabbing * {
   border-bottom: 1.5px solid currentColor;
 }
 
+/* didascalia breve sotto un'immagine (es. "Prima" / "Dopo") */
+.ph-cap {
+  padding: 10px 14px 12px;
+  font-family: var(--f-hand);
+  font-size: 1.3rem;
+  color: var(--mauve);
+}
+
 /* tre immagini affiancate (es. le locandine di una campagna) */
 .cb-pair.trio {
   grid-template-columns: repeat(3, minmax(0, 1fr));

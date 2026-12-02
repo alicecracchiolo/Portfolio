@@ -263,80 +263,95 @@
           "On EPICODE I learned to build credibility through research, listening and translation. Understanding before writing, finding reliable sources, choosing the right angle and changing format depending on the goal.")
       }
     },
-    /* Prova di selezione. Le immagini usano il segnaposto (ph): se un file manca
-       resta il riquadro tratteggiato con codice e descrizione. */
+    /* Suarez Company: i profili gestiti da novembre 2026. Le immagini usano il segnaposto (ph):
+       finché un file manca resta il riquadro tratteggiato con codice e descrizione. */
     {
       id: "suarez",
-      name: "Suarez",
-      tag: L("Social Audit · Strategia di lancio · Multicanale", "Social Audit · Launch Strategy · Multichannel"),
+      name: "Suarez Company",
+      tag: L("Social Media Management · Content Strategy", "Social Media Management · Content Strategy"),
       color: "var(--mist-3)",
       ink: "var(--graphite)",
-      cover: { fit: "photo", ph: { code: "SZ-00", desc: L("Copertina del progetto", "Project cover"), src: "assets/prove/suarez/SZ-00.webp" } },
-      title: L("Il layering, anche per la casa.", "Layering, for the home too."),
-      hook: L("4 profili analizzati, 1 strategia di lancio, 4 canali", "4 profiles audited, 1 launch strategy, 4 channels"),
-      desc: L("Audit dei profili di un gruppo di profumazioni per casa e bucato, e strategia di lancio per una nuova gamma di ammorbidenti.",
-        "An audit of the profiles of a home and laundry fragrance group, and a launch strategy for a new range of fabric softeners."),
-      secondary: L("Social Media & Content Creator Challenge · Suarez Company · Ottobre 2026", "Social Media & Content Creator Challenge · Suarez Company · October 2026"),
-      skills: ["Social Audit", "Brand Positioning", "Launch Strategy", "Influencer Marketing", "Moodboard", "Content Creation", "Video Editing"],
-      question: L("Come lanci un ammorbidente come se fosse un profumo?", "How do you launch a fabric softener as if it were a perfume?"),
-      meta: L("Prova di selezione · non commissionata né pubblicata · Instagram, TikTok, Facebook, Pinterest",
-        "Hiring challenge · not commissioned or published · Instagram, TikTok, Facebook, Pinterest"),
+      cover: { src: "assets/suarez/cover.webp", alt: L("Logo Suarez Company", "Suarez Company logo"), fit: "photo" },
+      title: L("Cinque profili, cinque voci.", "Five profiles, five voices."),
+      hook: L("5 profili social seguiti da novembre 2026", "5 social profiles managed since November 2026"),
+      desc: L("Strategia, contenuti e organizzazione per i profili di Eloderma, Nanì, Sweet Home, Sweet Care e Mhuar Profumi.",
+        "Strategy, content and organization for the Eloderma, Nanì, Sweet Home, Sweet Care and Mhuar Profumi profiles."),
+      secondary: L("Social Media Manager · da novembre 2026", "Social Media Manager · since November 2026"),
+      skills: ["Social Media Management", "Content Strategy", "Brand Positioning", "Editorial Planning", "Workflow Design", "Competitor & Influencer Monitoring"],
+      question: L("Come racconti cinque brand diversi senza perderne nessuno?", "How do you tell five different brands' stories without losing any of them?"),
+      meta: L("Suarez Company · da novembre 2026 · Eloderma, Nanì, Sweet Home, Sweet Care, Mhuar Profumi",
+        "Suarez Company · since November 2026 · Eloderma, Nanì, Sweet Home, Sweet Care, Mhuar Profumi"),
+      intro: [
+        L("A novembre ho iniziato a seguire cinque profili social di Suarez Company, ognuno con prodotti, pubblico e personalità diversi.",
+          "In November I started managing five Suarez Company social profiles, each with its own products, audience and personality."),
+        L("La prima cosa da decidere era come raccontare ognuno. La seconda era come tenerli tutti in ordine.",
+          "The first thing to decide was how to tell each one's story. The second was how to keep them all in order.")
+      ],
       blocks: [
-        { type: "text", title: L("Da dove partivo", "Where I started"), paras: [
-          L("Quattro profili, tutti sotto i 5.000 follower, ognuno con un punto di forza da valorizzare. Sweet Home aveva prodotti perfetti per i social e un mondo riconoscibile come quello di Layali: il passo successivo era dare al feed una regia e raccontare il Made in Italy dell'azienda.",
-            "Four profiles, all under 5,000 followers, each with a strength worth building on. Sweet Home had products made for social and a world as recognizable as Layali's: the next step was to give the feed a sense of direction and tell the story of the company's Made in Italy.")
+        /* --- I profili: una strategia per ognuno --- */
+        { type: "text", kicker: L("I profili", "The profiles"), title: L("Una strategia per ogni profilo.", "A strategy for every profile."), paras: [
+          L("Prima di pubblicare ho deciso come raccontare ciascun brand: cosa deve comunicare, con quale tono e con quale linguaggio visivo. Qui sotto, come sono cambiati i profili.",
+            "Before publishing anything, I decided how to tell each brand's story: what it needs to say, in what tone and with what visual language. Below, how the profiles have changed.")
         ] },
-        { type: "highlight", html: L("Come si stratificano i profumi sul corpo, si possono stratificare <em>anche in casa.</em>",
-          "Just as you layer fragrances on your skin, you can layer them <em>at home too.</em>") },
-        { type: "text", small: true, paras: [
-          L("Ammorbidente, profumo per bucato, profumo per tessuti, profumatore: Sweet Home punta sulle fragranze e crea questa esigenza.",
-            "Fabric softener, laundry perfume, fabric spray, home diffuser: Sweet Home leads with fragrance and creates the need.")
+        // TODO: strategia di Eloderma (in attesa del racconto di Alice) e screenshot SZ-01/SZ-02
+        { type: "text", title: "Eloderma", paras: [] },
+        { type: "images", layout: "pair", ratio: "4/5", items: [
+          { code: "SZ-01", desc: L("Eloderma · feed prima", "Eloderma · feed before"), caption: L("Prima", "Before"), src: "assets/suarez/eloderma-prima.webp" },
+          { code: "SZ-02", desc: L("Eloderma · feed dopo", "Eloderma · feed after"), caption: L("Dopo", "After"), src: "assets/suarez/eloderma-dopo.webp" }
         ] },
-        { type: "text", kicker: L("Il feed", "The feed"), title: L("Due anime ai lati, le persone al centro", "Two souls on the sides, people in the middle"), paras: [
-          L("A sinistra la linea orientale, calda e preziosa. A destra la linea pop, fresca e allegra. Al centro le persone: creator, ufficio, backstage dello spot TV. Con l'AI solo per il mood, mai al posto del prodotto.",
-            "On the left, the oriental line: warm and precious. On the right, the pop line: fresh and cheerful. In the middle, people: creators, the office, behind the scenes of the TV ad. AI only for mood, never in place of the product.")
+        // TODO: strategia di Nanì (in attesa del racconto di Alice) e screenshot SZ-03/SZ-04
+        { type: "text", title: "Nanì", paras: [] },
+        { type: "images", layout: "pair", ratio: "4/5", items: [
+          { code: "SZ-03", desc: L("Nanì · feed prima", "Nanì · feed before"), caption: L("Prima", "Before"), src: "assets/suarez/nani-prima.webp" },
+          { code: "SZ-04", desc: L("Nanì · feed dopo", "Nanì · feed after"), caption: L("Dopo", "After"), src: "assets/suarez/nani-dopo.webp" }
+        ] },
+        // TODO: strategia di Sweet Home (in attesa del racconto di Alice) e screenshot SZ-05/SZ-06
+        { type: "text", title: "Sweet Home", paras: [] },
+        { type: "images", layout: "pair", ratio: "4/5", items: [
+          { code: "SZ-05", desc: L("Sweet Home · feed prima", "Sweet Home · feed before"), caption: L("Prima", "Before"), src: "assets/suarez/sweet-home-prima.webp" },
+          { code: "SZ-06", desc: L("Sweet Home · feed dopo", "Sweet Home · feed after"), caption: L("Dopo", "After"), src: "assets/suarez/sweet-home-dopo.webp" }
+        ] },
+        // TODO: strategia di Sweet Care (in attesa del racconto di Alice) e screenshot SZ-07/SZ-08
+        { type: "text", title: "Sweet Care", paras: [] },
+        { type: "images", layout: "pair", ratio: "4/5", items: [
+          { code: "SZ-07", desc: L("Sweet Care · feed prima", "Sweet Care · feed before"), caption: L("Prima", "Before"), src: "assets/suarez/sweet-care-prima.webp" },
+          { code: "SZ-08", desc: L("Sweet Care · feed dopo", "Sweet Care · feed after"), caption: L("Dopo", "After"), src: "assets/suarez/sweet-care-dopo.webp" }
+        ] },
+        // TODO: strategia di Mhuar Profumi (in attesa del racconto di Alice) e screenshot SZ-09/SZ-10
+        { type: "text", title: "Mhuar Profumi", paras: [] },
+        { type: "images", layout: "pair", ratio: "4/5", items: [
+          { code: "SZ-09", desc: L("Mhuar Profumi · feed prima", "Mhuar Profumi · feed before"), caption: L("Prima", "Before"), src: "assets/suarez/mhuar-prima.webp" },
+          { code: "SZ-10", desc: L("Mhuar Profumi · feed dopo", "Mhuar Profumi · feed after"), caption: L("Dopo", "After"), src: "assets/suarez/mhuar-dopo.webp" }
+        ] },
+
+        /* --- Il sistema --- */
+        { type: "text", kicker: L("Il sistema", "The system"), title: L("Cinque profili, un posto solo dove guardare.", "Five profiles, one place to look."), paras: [
+          L("Con cinque profili e più reparti coinvolti, serviva un modo per tenere tutto ordinato e visibile prima della pubblicazione. Così ho costruito un gestionale dei contenuti con Claude e un sistema di pagine su Notion.",
+            "With five profiles and several departments involved, I needed a way to keep everything organized and visible before publishing. So I built a content management tool with Claude and a system of pages in Notion.")
+        ] },
+        { type: "list", items: [
+          [L("Gestionale dei contenuti", "Content tracker"), L("Ogni contenuto creato è tracciato, ordinato e facile da ritrovare per chiunque debba vederlo prima della pubblicazione.", "Every piece of content is tracked, organized and easy to find for anyone who needs to see it before it goes live.")],
+          [L("Un calendario per profilo", "A calendar per profile"), L("Su Notion ogni profilo ha la sua pagina con il suo calendario, e un calendario condiviso li tiene insieme.", "In Notion each profile has its own page and calendar, and a shared calendar brings them together.")],
+          [L("Anteprima del feed", "Feed preview"), L("Vedo il feed prima che venga pubblicato, così scelgo meglio l'ordine dei post.", "I can see the feed before it goes live, so I can choose the order of posts more carefully.")],
+          [L("Competitor e influencer", "Competitors & influencers"), L("Il monitoraggio di competitor e influencer è raccolto nello stesso posto.", "Competitor and influencer monitoring lives in the same place.")],
+          [L("Aperto agli altri reparti", "Open to other teams"), L("Gli altri reparti vedono cosa sto preparando e possono lasciare commenti prima della pubblicazione.", "Other departments can see what I'm preparing and leave comments before anything is published.")]
+        ] },
+        { type: "highlight", html: L("In un settore dove etichette e prodotti cambiano di continuo, <em>il controllo prima della pubblicazione fa la differenza.</em>",
+          "In an industry where labels and products change all the time, <em>checking before publishing makes all the difference.</em>") },
+        // TODO: screenshot di Notion e del gestionale (SZ-11..SZ-14)
+        { type: "images", layout: "pair", ratio: "16/9", items: [
+          { code: "SZ-11", desc: L("Notion · pagina di un profilo con il suo calendario", "Notion · a profile page with its calendar"), src: "assets/suarez/notion-profilo.webp" },
+          { code: "SZ-12", desc: L("Notion · calendario condiviso", "Notion · shared calendar"), src: "assets/suarez/notion-calendario.webp" }
         ] },
         { type: "images", layout: "pair", ratio: "16/9", items: [
-          { code: "SZ-01", desc: L("Schema del feed", "Feed layout"), src: "assets/prove/suarez/SZ-01.webp" },
-          { code: "SZ-02", desc: L("Moodboard", "Moodboard"), src: "assets/prove/suarez/SZ-02.webp" }
-        ] },
-        { type: "text", kicker: L("I contenuti", "The content"), paras: [
-          L("Un carosello per la linea orientale, che fa sentire il profumo di Oudiyah attraverso la foto, e un reel reveal per la linea pop: gli spezzoni diventano i teaser prima del lancio.",
-            "A carousel for the oriental line, letting you smell Oudiyah through a photo, and a reveal reel for the pop line: its cut-downs become the teasers ahead of launch.")
-        ] },
-        { type: "images", ratio: "4/5", items: [
-          { code: "SZ-03", desc: L("Carosello Oudiyah · Che profumo ha casa tua?", "Oudiyah carousel · What does your home smell like?"), src: "assets/prove/suarez/SZ-03.webp" },
-          { code: "SZ-04", desc: L("Carosello Oudiyah · Quello delle lenzuola appena cambiate", "Oudiyah carousel · Like freshly changed sheets"), src: "assets/prove/suarez/SZ-04.webp" },
-          { code: "SZ-05", desc: L("Carosello Oudiyah · Per tessuti e ambienti", "Oudiyah carousel · For fabrics and rooms"), src: "assets/prove/suarez/SZ-05.webp" },
-          { code: "SZ-06", desc: L("Carosello Oudiyah · Un gesto semplice", "Oudiyah carousel · One simple gesture"), src: "assets/prove/suarez/SZ-06.webp" },
-          { code: "SZ-07", desc: L("Carosello Oudiyah · Caldo. Intenso. Avvolgente.", "Oudiyah carousel · Warm. Intense. Enveloping."), src: "assets/prove/suarez/SZ-07.webp" }
-        ] },
-        // reel reveal della linea Fiorito: parte muto quando entra nello schermo, al clic si apre con l'audio
-        { type: "gallery", vertical: true, items: [
-          { src: "assets/prove/suarez/fiorito-reel.mp4", poster: "assets/prove/suarez/fiorito-reel.webp" }
-        ] },
-        { type: "steps", kicker: L("Il lancio in quattro fasi", "A four-phase launch"),
-          items: [L("Teasing", "Teasing"), L("Reveal + ADV", "Reveal + ADV"), L("Amplificazione", "Amplification"), L("Mantenimento", "Sustain")] },
-        { type: "text", small: true, paras: [
-          L("Prima creo desiderio, poi presento la gamma e la spingo subito, poi amplifico ciò che funziona e infine faccio vivere il prodotto attraverso le persone e i contenuti evergreen.",
-            "First I build desire, then I introduce the range and push it straight away, then I amplify what works, and finally I keep the product alive through people and evergreen content.")
-        ] },
-        { type: "list", kicker: L("Un ruolo per ogni canale", "A role for every channel"), items: [
-          ["Instagram", L("Editoriale e sensoriale.", "Editorial and sensory.")],
-          ["TikTok", L("Conversazione, trend, routine del bucato.", "Conversation, trends, laundry routines.")],
-          ["Facebook", L("Informativo e commerciale.", "Informative and commercial.")],
-          ["Pinterest", L("Un universo visivo che resta vivo nel tempo.", "A visual world that stays alive over time.")]
-        ] },
-        { type: "text", small: true, paras: [
-          L("E un test creativo su Meta: influencer-led contro brand-led, stesso pubblico e stesso budget, per capire quale linguaggio funziona meglio.",
-            "Plus a creative test on Meta: influencer-led versus brand-led, same audience and same budget, to see which language works better.")
+          { code: "SZ-13", desc: L("Gestionale · anteprima del feed", "Tracker · feed preview"), src: "assets/suarez/anteprima-feed.webp" },
+          { code: "SZ-14", desc: L("Gestionale · competitor e influencer", "Tracker · competitors and influencers"), src: "assets/suarez/competitor.webp" }
         ] }
       ],
       closing: {
-        title: L("Non lanciamo solo una gamma di ammorbidenti.<br>Lanciamo diversi modi di far profumare la casa.",
-          "We're not just launching a range of fabric softeners.<br>We're launching new ways to make a home smell good."),
-        note: L("Alcune immagini di sfondo e di prodotto sono state generate con l'AI e rifinite in Illustrator.",
-          "Some background and product images were generated with AI and refined in Illustrator.")
+        title: L("Lavoro in corso.<br>I risultati arriveranno.", "Work in progress.<br>Results are on the way."),
+        text: L("Ho iniziato a novembre: per ora posso mostrare le scelte e il sistema che le tiene insieme. I numeri li aggiungerò qui appena ci saranno.",
+          "I started in November: for now I can show the choices and the system that holds them together. I'll add the numbers here as soon as they're in.")
       }
     },
     {
