@@ -273,7 +273,7 @@
       ink: "var(--graphite)",
       cover: { src: "assets/suarez/cover.webp", alt: L("Logo Suarez Company", "Suarez Company logo"), fit: "photo" },
       title: L("Cinque profili, cinque voci.", "Five profiles, five voices."),
-      hook: L("5 profili social seguiti da novembre 2026", "5 social profiles managed since November 2026"),
+      hook: L("15 ordini e-commerce dalla prima campagna di Black Friday", "15 online orders from the first Black Friday campaign"),
       desc: L("Strategia, contenuti e organizzazione per i profili di Eloderma, Nanì, Sweet Home, Sweet Care e Mhuar Profumi.",
         "Strategy, content and organization for the Eloderma, Nanì, Sweet Home, Sweet Care and Mhuar Profumi profiles."),
       secondary: L("Social Media Manager · da novembre 2026", "Social Media Manager · since November 2026"),
@@ -288,6 +288,14 @@
           "The first thing to decide was how to tell each one's story. The second was how to keep them all in order.")
       ],
       blocks: [
+        /* --- Black Friday: il primo obiettivo --- */
+        { type: "text", kicker: L("Il primo obiettivo", "The first goal"), title: L("Portare le persone sull'e-commerce.", "Bringing people to the online store."), paras: [
+          L("I prodotti Suarez si trovano nella grande distribuzione, ma c'è anche un e-commerce: l'obiettivo che mi è stato dato all'inizio era far crescere gli acquisti lì. Sono entrata a ridosso del Black Friday, così ho fatto partire subito una campagna su tutti i profili.",
+            "Suarez products are sold in large retail chains, but there's also an online store: the goal I was given from day one was to grow sales there. I joined right before Black Friday, so I launched a campaign across all profiles straight away.")
+        ] },
+        { type: "highlight", html: L("Lanciata venerdì 27 novembre e sponsorizzata per poco tempo: <em>15 ordini sull'e-commerce.</em>",
+          "Launched on Friday, November 27 and promoted for just a short time: <em>15 orders on the online store.</em>") },
+
         /* --- I profili: una strategia per ognuno --- */
         { type: "text", kicker: L("I profili", "The profiles"), title: L("Una strategia per ogni profilo.", "A strategy for every profile."), paras: [
           L("Prima di pubblicare ho deciso come raccontare ciascun brand: cosa deve comunicare, con quale tono e con quale linguaggio visivo. Qui sotto, come sono cambiati i profili.",
@@ -323,8 +331,17 @@
           { code: "SZ-03", desc: L("Nanì · feed prima", "Nanì · feed before"), caption: L("Prima", "Before"), src: "assets/suarez/nani-prima.webp" },
           { code: "SZ-04", desc: L("Nanì · feed dopo", "Nanì · feed after"), caption: L("Dopo", "After"), src: "assets/suarez/nani-dopo.webp" }
         ] },
-        // TODO: strategia di Sweet Home (in attesa del racconto di Alice) e screenshot SZ-05/SZ-06
-        { type: "text", title: "Sweet Home", paras: [] },
+        // TODO: screenshot SZ-05/SZ-06
+        { type: "text", title: "Sweet Home", paras: [
+          L("Sweet Home parla di cura della casa e del bucato. Il mio obiettivo è far capire che il layering non si fa solo con crema corpo e profumo, ma anche con i detersivi che usi.",
+            "Sweet Home is about caring for your home and your laundry. My goal is to show that layering isn't just about body cream and perfume, but also about the detergents you use."),
+          L("Per il calendario dell'avvento ho distribuito le promo su una decina di giorni, alternandole con stories interattive e consigli per la casa. I primi post erano centrati sul prodotto, con qualche consiglio pratico; poi il feed è passato a un'estetica più editoriale, pulita, che richiamasse le profumazioni.",
+            "For the advent calendar I spread the promos over about ten days, alternating them with interactive stories and home tips. The first posts focused on the product, with a few practical tips; then the feed moved to a cleaner, more editorial look that evokes the fragrances."),
+          L("Da qui in avanti la linea è dare qualcosa di utile: una gift guide per Natale, come lavare il tuo maglione preferito per Capodanno. Il prodotto lo trovi anche sugli scaffali; sul profilo deve nascere la fiducia.",
+            "From here on, the idea is to offer something useful: a gift guide for Christmas, how to wash your favorite sweater for New Year's. You can find the product on the shelf anyway; the profile is where trust has to grow.")
+        ] },
+        { type: "highlight", html: L("Non voglio che lo compri perché è il più economico sullo scaffale. <em>Voglio che lo compri perché sappiamo il fatto nostro.</em>",
+          "I don't want you to buy it because it's the cheapest on the shelf. <em>I want you to buy it because we know what we're doing.</em>") },
         { type: "images", layout: "pair", ratio: "4/5", items: [
           { code: "SZ-05", desc: L("Sweet Home · feed prima", "Sweet Home · feed before"), caption: L("Prima", "Before"), src: "assets/suarez/sweet-home-prima.webp" },
           { code: "SZ-06", desc: L("Sweet Home · feed dopo", "Sweet Home · feed after"), caption: L("Dopo", "After"), src: "assets/suarez/sweet-home-dopo.webp" }
@@ -368,8 +385,8 @@
       ],
       closing: {
         title: L("Lavoro in corso.<br>I risultati arriveranno.", "Work in progress.<br>Results are on the way."),
-        text: L("Ho iniziato a novembre: per ora posso mostrare le scelte e il sistema che le tiene insieme. I numeri li aggiungerò qui appena ci saranno.",
-          "I started in November: for now I can show the choices and the system that holds them together. I'll add the numbers here as soon as they're in.")
+        text: L("Ho iniziato a novembre: oltre al primo risultato del Black Friday, per ora posso mostrare le scelte e il sistema che le tiene insieme. Gli altri numeri li aggiungerò qui appena ci saranno.",
+          "I started in November: besides the first Black Friday result, for now I can show the choices and the system that holds them together. I'll add the other numbers here as soon as they're in.")
       }
     },
     {
