@@ -274,13 +274,13 @@
       cover: { src: "assets/suarez/cover.webp", alt: L("Logo Suarez Company", "Suarez Company logo"), fit: "photo" },
       title: L("Cinque profili, cinque voci.", "Five profiles, five voices."),
       hook: L("15 ordini e-commerce dalla prima campagna di Black Friday", "15 online orders from the first Black Friday campaign"),
-      desc: L("Strategia, contenuti e organizzazione per i profili di Eloderma, Nanì, Sweet Home, Sweet Care e Mhuar Profumi.",
-        "Strategy, content and organization for the Eloderma, Nanì, Sweet Home, Sweet Care and Mhuar Profumi profiles."),
+      desc: L("Strategia, contenuti e organizzazione per i profili di Eloderma, Nanì, Sweet Home, Sweet Car e Mhuar Profumi.",
+        "Strategy, content and organization for the Eloderma, Nanì, Sweet Home, Sweet Car and Mhuar Profumi profiles."),
       secondary: L("Social Media Manager · da novembre 2026", "Social Media Manager · since November 2026"),
       skills: ["Social Media Management", "Content Strategy", "Brand Positioning", "Editorial Planning", "Influencer Marketing", "Workflow Design", "Competitor & Influencer Monitoring"],
       question: L("Come racconti cinque brand diversi senza perderne nessuno?", "How do you tell five different brands' stories without losing any of them?"),
-      meta: L("Suarez Company · da novembre 2026 · Eloderma, Nanì, Sweet Home, Sweet Care, Mhuar Profumi",
-        "Suarez Company · since November 2026 · Eloderma, Nanì, Sweet Home, Sweet Care, Mhuar Profumi"),
+      meta: L("Suarez Company · da novembre 2026 · Eloderma, Nanì, Sweet Home, Sweet Car, Mhuar Profumi",
+        "Suarez Company · since November 2026 · Eloderma, Nanì, Sweet Home, Sweet Car, Mhuar Profumi"),
       intro: [
         L("A novembre ho iniziato a seguire cinque profili social di Suarez Company, ognuno con prodotti, pubblico e personalità diversi.",
           "In November I started managing five Suarez Company social profiles, each with its own products, audience and personality."),
@@ -346,11 +346,18 @@
           { code: "SZ-05", desc: L("Sweet Home · feed prima", "Sweet Home · feed before"), caption: L("Prima", "Before"), src: "assets/suarez/sweet-home-prima.webp" },
           { code: "SZ-06", desc: L("Sweet Home · feed dopo", "Sweet Home · feed after"), caption: L("Dopo", "After"), src: "assets/suarez/sweet-home-dopo.webp" }
         ] },
-        // TODO: strategia di Sweet Care (in attesa del racconto di Alice) e screenshot SZ-07/SZ-08
-        { type: "text", title: "Sweet Care", paras: [] },
+        // TODO: screenshot SZ-07/SZ-08
+        { type: "text", title: "Sweet Car", paras: [
+          L("È il profilo dove pubblichiamo meno, ma secondo me ha molto potenziale. Il protagonista è Bubu, l'orsacchiotto che profuma la tua macchina: il mio obiettivo è farlo diventare il compagno di viaggio ufficiale dei travel blogger.",
+            "It's the profile we post on least, but I think it has a lot of potential. The star is Bubu, the little teddy bear that makes your car smell good: my goal is to make him the official travel buddy of travel bloggers."),
+          L("Così Bubu ha iniziato a parlare: vuole essere tuo amico, il tuo compagno di avventure. Nel feed sono arrivati elementi più simpatici, non solo il personaggio dentro l'auto, e reel pensati per costruire il suo immaginario. Per Natale il focus è sulla capsule collection, che esce solo in questo periodo.",
+            "So Bubu started talking: he wants to be your friend, your adventure buddy. The feed got more playful touches, not just the character inside the car, plus reels designed to build his world. For Christmas the focus is on the capsule collection, which is only out for the season."),
+          L("Il passo successivo è la community: è lì che vedo lo spazio più grande per crescere.",
+            "The next step is the community: that's where I see the most room to grow.")
+        ] },
         { type: "images", layout: "pair", ratio: "4/5", items: [
-          { code: "SZ-07", desc: L("Sweet Care · feed prima", "Sweet Care · feed before"), caption: L("Prima", "Before"), src: "assets/suarez/sweet-care-prima.webp" },
-          { code: "SZ-08", desc: L("Sweet Care · feed dopo", "Sweet Care · feed after"), caption: L("Dopo", "After"), src: "assets/suarez/sweet-care-dopo.webp" }
+          { code: "SZ-07", desc: L("Sweet Car · feed prima", "Sweet Car · feed before"), caption: L("Prima", "Before"), src: "assets/suarez/sweet-car-prima.webp" },
+          { code: "SZ-08", desc: L("Sweet Car · feed dopo", "Sweet Car · feed after"), caption: L("Dopo", "After"), src: "assets/suarez/sweet-car-dopo.webp" }
         ] },
         // TODO: strategia di Mhuar Profumi (in attesa del racconto di Alice) e screenshot SZ-09/SZ-10
         { type: "text", title: "Mhuar Profumi", paras: [] },
