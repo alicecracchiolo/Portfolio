@@ -311,7 +311,7 @@
           L("Prima di pubblicare ho deciso come raccontare ogni brand: cosa dire, con che tono, con quale linguaggio visivo. Una regola vale per tutti: meno prodotti, raccontati meglio.",
             "Before publishing anything, I decided how to tell each brand's story: what to say, in what tone, with what visual language. One rule applies to all of them: fewer products, told better.")
         ] },
-        // TODO: screenshot SZ-01/SZ-02
+        // TODO: feed prima SZ-01
         { type: "text", title: "Eloderma", paras: [
           L("Quando sono arrivata, il feed di Eloderma era un insieme di prodotti senza una linea: tante referenze, ognuna con grafiche e un mondo visivo diverso. Le ho raccolte in sottogruppi, con sei post ciascuno: le creme corpo, bagnoschiuma e shampoo di Eloderma Classic, la linea professionale Eloderma by ProViv. In mezzo, i post di Natale.",
             "When I arrived, Eloderma's feed was a mix of products with no direction: lots of items, each with its own graphics and visual world. I grouped them into sub-ranges with six posts each: the body creams, the Eloderma Classic shower gels and shampoos, and the professional Eloderma by ProViv line. In between, the Christmas posts."),
@@ -324,11 +324,11 @@
           [L("Relatable", "Relatable"), L("Post pensati per essere condivisi, come i buoni propositi per il 2027: farsi la doccia con calma.", "Posts made to be shared, like the 2027 resolutions: take your time in the shower.")],
           [L("Estetici", "Aesthetic"), L("Immagini più curate, che fanno respirare il feed.", "More polished images that let the feed breathe.")]
         ] },
-        { type: "images", layout: "pair", ratio: "4/5", items: [
+        { type: "images", layout: "pair", ratio: "4/7", items: [
           { code: "SZ-01", desc: L("Eloderma · feed prima", "Eloderma · feed before"), caption: L("Prima", "Before"), src: "assets/suarez/eloderma-prima.webp" },
           { code: "SZ-02", desc: L("Eloderma · feed dopo", "Eloderma · feed after"), caption: L("Dopo", "After"), src: "assets/suarez/eloderma-dopo.webp" }
         ] },
-        // TODO: screenshot SZ-03/SZ-04
+        // TODO: feed prima SZ-03
         { type: "text", title: "Nanì", paras: [
           L("Nanì l'ho portato verso un'identità più giovane e bubbly: tanto rosa, un'estetica un po' brat, un tono simpatico. È un brand economico, e proprio per questo può parlare a tutti, dai 15 ai 60 anni.",
             "I took Nanì toward a younger, bubblier identity: lots of pink, a slightly brat aesthetic, a playful tone. It's an affordable brand, and that's exactly why it can speak to everyone, from 15 to 60."),
@@ -338,11 +338,11 @@
             "Influencer marketing kicked off for the launch too: we sent products to a number of influencers and the response has been very positive, from collaboration requests to customers saying how much they like the products."),
           '<a class="cb-link" href="https://www.instagram.com/nani_bysuarezcompany/" target="_blank" rel="noopener noreferrer" data-cursor="apri">@nani_bysuarezcompany ↗</a>'
         ] },
-        { type: "images", layout: "pair", ratio: "4/5", items: [
+        { type: "images", layout: "pair", ratio: "4/7", items: [
           { code: "SZ-03", desc: L("Nanì · feed prima", "Nanì · feed before"), caption: L("Prima", "Before"), src: "assets/suarez/nani-prima.webp" },
           { code: "SZ-04", desc: L("Nanì · feed dopo", "Nanì · feed after"), caption: L("Dopo", "After"), src: "assets/suarez/nani-dopo.webp" }
         ] },
-        // TODO: screenshot SZ-05/SZ-06
+        // TODO: feed prima SZ-05
         { type: "text", title: "Sweet Home", paras: [
           L("Sweet Home parla di cura della casa e del bucato. Il mio obiettivo è far capire che il layering non si fa solo con crema corpo e profumo, ma anche con i detersivi che usi.",
             "Sweet Home is about caring for your home and your laundry. My goal is to show that layering isn't just about body cream and perfume, but also about the detergents you use."),
@@ -354,11 +354,11 @@
         ] },
         { type: "highlight", html: L("Non voglio che lo compri perché è il più economico sullo scaffale. <em>Voglio che lo compri perché sappiamo il fatto nostro.</em>",
           "I don't want you to buy it because it's the cheapest on the shelf. <em>I want you to buy it because we know what we're doing.</em>") },
-        { type: "images", layout: "pair", ratio: "4/5", items: [
+        { type: "images", layout: "pair", ratio: "4/7", items: [
           { code: "SZ-05", desc: L("Sweet Home · feed prima", "Sweet Home · feed before"), caption: L("Prima", "Before"), src: "assets/suarez/sweet-home-prima.webp" },
           { code: "SZ-06", desc: L("Sweet Home · feed dopo", "Sweet Home · feed after"), caption: L("Dopo", "After"), src: "assets/suarez/sweet-home-dopo.webp" }
         ] },
-        // TODO: screenshot SZ-07/SZ-08
+        // TODO: feed prima SZ-07
         { type: "text", title: "Sweet Car", paras: [
           L("È il profilo su cui pubblichiamo meno, ma per me ha molto potenziale. Il protagonista è Bubu, l'orsacchiotto che profuma la tua macchina: il mio obiettivo è farlo diventare il compagno di viaggio ufficiale dei travel blogger.",
             "It's the profile we post on least, but I think it has a lot of potential. The star is Bubu, the little teddy bear that makes your car smell good: my goal is to make him the official travel buddy of travel bloggers."),
@@ -368,7 +368,7 @@
             "The next step is the community: that's where I see the most room to grow."),
           '<a class="cb-link" href="https://www.instagram.com/sweetcar_bysuarezcompany/" target="_blank" rel="noopener noreferrer" data-cursor="apri">@sweetcar_bysuarezcompany ↗</a>'
         ] },
-        { type: "images", layout: "pair", ratio: "4/5", items: [
+        { type: "images", layout: "pair", ratio: "4/7", items: [
           { code: "SZ-07", desc: L("Sweet Car · feed prima", "Sweet Car · feed before"), caption: L("Prima", "Before"), src: "assets/suarez/sweet-car-prima.webp" },
           { code: "SZ-08", desc: L("Sweet Car · feed dopo", "Sweet Car · feed after"), caption: L("Dopo", "After"), src: "assets/suarez/sweet-car-dopo.webp" }
         ] },
@@ -392,10 +392,12 @@
         ] },
         { type: "highlight", html: L("In un settore dove etichette e prodotti cambiano di continuo, <em>il controllo prima della pubblicazione fa la differenza.</em>",
           "In an industry where labels and products change all the time, <em>checking before publishing makes all the difference.</em>") },
-        // TODO: screenshot di Notion e del gestionale (SZ-11..SZ-14)
-        { type: "images", layout: "pair", ratio: "16/9", items: [
-          { code: "SZ-11", desc: L("Notion · pagina di un profilo con il suo calendario", "Notion · a profile page with its calendar"), src: "assets/suarez/notion-profilo.webp" },
-          { code: "SZ-12", desc: L("Notion · calendario condiviso", "Notion · shared calendar"), src: "assets/suarez/notion-calendario.webp" }
+        // TODO: screenshot del gestionale (SZ-13, SZ-14)
+        { type: "images", layout: "pair", ratio: "5/4", items: [
+          { code: "SZ-11", desc: L("Notion · la pagina principale: profili, oggi, questa settimana", "Notion · the main page: profiles, today, this week"), src: "assets/suarez/notion-profilo.webp",
+            alt: L("Pagina Notion Suarezcompany con i cinque profili e i contenuti di oggi e della settimana", "Suarezcompany Notion page with the five profiles and today's and this week's content") },
+          { code: "SZ-12", desc: L("Notion · i contenuti in uscita nei prossimi 7 giorni", "Notion · content going out in the next 7 days"), src: "assets/suarez/notion-calendario.webp",
+            alt: L("Bacheca Notion dei contenuti in uscita nei prossimi 7 giorni, divisi per profilo", "Notion board of content going out in the next 7 days, grouped by profile") }
         ] },
         { type: "images", layout: "pair", ratio: "16/9", items: [
           { code: "SZ-13", desc: L("Gestionale · anteprima del feed", "Tracker · feed preview"), src: "assets/suarez/anteprima-feed.webp" },
