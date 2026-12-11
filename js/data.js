@@ -311,8 +311,7 @@
           L("Prima di pubblicare ho deciso come raccontare ogni brand: cosa dire, con che tono, con quale linguaggio visivo. Una regola vale per tutti: meno prodotti, raccontati meglio.",
             "Before publishing anything, I decided how to tell each brand's story: what to say, in what tone, with what visual language. One rule applies to all of them: fewer products, told better.")
         ] },
-        // TODO: feed prima SZ-01
-        { type: "text", title: "Eloderma", paras: [
+                { type: "text", title: "Eloderma", paras: [
           L("Quando sono arrivata, il feed di Eloderma era un insieme di prodotti senza una linea: tante referenze, ognuna con grafiche e un mondo visivo diverso. Le ho raccolte in sottogruppi, con sei post ciascuno: le creme corpo, bagnoschiuma e shampoo di Eloderma Classic, la linea professionale Eloderma by ProViv. In mezzo, i post di Natale.",
             "When I arrived, Eloderma's feed was a mix of products with no direction: lots of items, each with its own graphics and visual world. I grouped them into sub-ranges with six posts each: the body creams, the Eloderma Classic shower gels and shampoos, and the professional Eloderma by ProViv line. In between, the Christmas posts."),
           L("Il tono è quello di una mamma per amica: caldo e familiare, come quando chiedi un consiglio a casa. «La mamma aveva ragione: la crema corpo va messa sempre.» La linea shower per uomo parla con la stessa vicinanza.",
@@ -328,8 +327,7 @@
           { code: "SZ-01", desc: L("Eloderma · feed prima", "Eloderma · feed before"), caption: L("Prima", "Before"), src: "assets/suarez/eloderma-prima.webp" },
           { code: "SZ-02", desc: L("Eloderma · feed dopo", "Eloderma · feed after"), caption: L("Dopo", "After"), src: "assets/suarez/eloderma-dopo.webp" }
         ] },
-        // TODO: feed prima SZ-03
-        { type: "text", title: "Nanì", paras: [
+                { type: "text", title: "Nanì", paras: [
           L("Nanì l'ho portato verso un'identità più giovane e bubbly: tanto rosa, un'estetica un po' brat, un tono simpatico. È un brand economico, e proprio per questo può parlare a tutti, dai 15 ai 60 anni.",
             "I took Nanì toward a younger, bubblier identity: lots of pink, a slightly brat aesthetic, a playful tone. It's an affordable brand, and that's exactly why it can speak to everyone, from 15 to 60."),
           L("Ora il focus è la collezione di Natale: poche fragranze invece di tutto il catalogo, raccontate alternando video e grafiche pop, divertenti ed emozionali.",
@@ -342,8 +340,7 @@
           { code: "SZ-03", desc: L("Nanì · feed prima", "Nanì · feed before"), caption: L("Prima", "Before"), src: "assets/suarez/nani-prima.webp" },
           { code: "SZ-04", desc: L("Nanì · feed dopo", "Nanì · feed after"), caption: L("Dopo", "After"), src: "assets/suarez/nani-dopo.webp" }
         ] },
-        // TODO: feed prima SZ-05
-        { type: "text", title: "Sweet Home", paras: [
+                { type: "text", title: "Sweet Home", paras: [
           L("Sweet Home parla di cura della casa e del bucato. Il mio obiettivo è far capire che il layering non si fa solo con crema corpo e profumo, ma anche con i detersivi che usi.",
             "Sweet Home is about caring for your home and your laundry. My goal is to show that layering isn't just about body cream and perfume, but also about the detergents you use."),
           L("Per il calendario dell'avvento ho distribuito le promo su una decina di giorni, alternandole con stories interattive e consigli per la casa. I primi post erano centrati sul prodotto, con qualche consiglio pratico; poi il feed è passato a un'estetica più editoriale, pulita, che richiamasse le profumazioni.",
@@ -358,8 +355,7 @@
           { code: "SZ-05", desc: L("Sweet Home · feed prima", "Sweet Home · feed before"), caption: L("Prima", "Before"), src: "assets/suarez/sweet-home-prima.webp" },
           { code: "SZ-06", desc: L("Sweet Home · feed dopo", "Sweet Home · feed after"), caption: L("Dopo", "After"), src: "assets/suarez/sweet-home-dopo.webp" }
         ] },
-        // TODO: feed prima SZ-07
-        { type: "text", title: "Sweet Car", paras: [
+                { type: "text", title: "Sweet Car", paras: [
           L("È il profilo su cui pubblichiamo meno, ma per me ha molto potenziale. Il protagonista è Bubu, l'orsacchiotto che profuma la tua macchina: il mio obiettivo è farlo diventare il compagno di viaggio ufficiale dei travel blogger.",
             "It's the profile we post on least, but I think it has a lot of potential. The star is Bubu, the little teddy bear that makes your car smell good: my goal is to make him the official travel buddy of travel bloggers."),
           L("Così Bubu ha iniziato a parlare: vuole essere tuo amico, il tuo compagno di avventure. Nel feed sono arrivati elementi più simpatici, non solo il personaggio dentro l'auto, e reel pensati per costruire il suo immaginario. Per Natale il focus è sulla capsule collection, che esce solo in questo periodo.",
@@ -465,8 +461,8 @@
           ["Influencer marketing", L("Strategia in sviluppo, con creator coinvolti anche nelle fiere di settore a cui partecipa il brand.", "Strategy in development, with creators also involved in the trade fairs the brand attends.")],
           ["LinkedIn", L("Comunicazione B2B del brand.", "The brand's B2B communication.")]
         ] },
-        // TODO: feed prima/dopo (MH-04/MH-05)
-        { type: "images", layout: "pair", ratio: "4/5", kicker: L("Il feed", "The feed"), items: [
+        // TODO: feed dopo MH-05
+        { type: "images", layout: "pair", ratio: "4/7", kicker: L("Il feed", "The feed"), items: [
           { code: "MH-04", desc: L("Mhuar · feed prima", "Mhuar · feed before"), caption: L("Prima", "Before"), src: "assets/mhuar/prima.webp" },
           { code: "MH-05", desc: L("Mhuar · feed dopo", "Mhuar · feed after"), caption: L("Dopo", "After"), src: "assets/mhuar/dopo.webp" }
         ] }
