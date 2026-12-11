@@ -461,7 +461,6 @@
           ["Influencer marketing", L("Strategia in sviluppo, con creator coinvolti anche nelle fiere di settore a cui partecipa il brand.", "Strategy in development, with creators also involved in the trade fairs the brand attends.")],
           ["LinkedIn", L("Comunicazione B2B del brand.", "The brand's B2B communication.")]
         ] },
-        // TODO: feed dopo MH-05
         { type: "images", layout: "pair", ratio: "4/7", kicker: L("Il feed", "The feed"), items: [
           { code: "MH-04", desc: L("Mhuar · feed prima", "Mhuar · feed before"), caption: L("Prima", "Before"), src: "assets/mhuar/prima.webp" },
           { code: "MH-05", desc: L("Mhuar · feed dopo", "Mhuar · feed after"), caption: L("Dopo", "After"), src: "assets/mhuar/dopo.webp" }
