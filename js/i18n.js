@@ -76,7 +76,10 @@
     [".tl-item:nth-child(3) h4", "I add motion"],
     [".tl-item:nth-child(3) .tl-card p", "I choose to specialize in Video &amp; Digital Strategies. Filming, editing and social languages join writing: ideas start taking shape in a lot more ways."],
     [".tl-item:nth-child(4) h4", "From idea to publication"],
-    [".tl-item:nth-child(4) .tl-card p", "First Social Media Manager at Sinapss, then Content Marketing at BuddyJob. Today I follow content through the whole journey: concept, format, graphics, video, copy, publishing and community."],
+    [".tl-item:nth-child(4) .tl-card p", "First Social Media Manager at Sinapss, then Content Marketing at BuddyJob: I learn to follow content through the whole journey, from concept and format to graphics, video, copy, publishing and community."],
+    [".tl-item:nth-child(5) .tl-year", "Now"],
+    [".tl-item:nth-child(5) h4", "Social Media Strategist at Suarez Company"],
+    [".tl-item:nth-child(5) .tl-card p", "Since November I've been running five brands, from home care to Mhuar's luxury fragrances: strategy, content, influencer marketing and automations, from idea to publishing."],
     ["#filosofia .sec-title", "Philosophy"],
     ["#filoLead",
       'Not knowing how to do something doesn\'t mean it\'s ' +
