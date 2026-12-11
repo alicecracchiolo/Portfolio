@@ -388,15 +388,16 @@
         ] },
         { type: "highlight", html: L("In un settore dove etichette e prodotti cambiano di continuo, <em>il controllo prima della pubblicazione fa la differenza.</em>",
           "In an industry where labels and products change all the time, <em>checking before publishing makes all the difference.</em>") },
-        // TODO: screenshot del gestionale (SZ-13, SZ-14)
+        // TODO: screenshot competitor e influencer (SZ-14)
         { type: "images", layout: "pair", ratio: "5/4", items: [
           { code: "SZ-11", desc: L("Notion · la pagina principale: profili, oggi, questa settimana", "Notion · the main page: profiles, today, this week"), src: "assets/suarez/notion-profilo.webp",
             alt: L("Pagina Notion Suarezcompany con i cinque profili e i contenuti di oggi e della settimana", "Suarezcompany Notion page with the five profiles and today's and this week's content") },
           { code: "SZ-12", desc: L("Notion · i contenuti in uscita nei prossimi 7 giorni", "Notion · content going out in the next 7 days"), src: "assets/suarez/notion-calendario.webp",
             alt: L("Bacheca Notion dei contenuti in uscita nei prossimi 7 giorni, divisi per profilo", "Notion board of content going out in the next 7 days, grouped by profile") }
         ] },
-        { type: "images", layout: "pair", ratio: "16/9", items: [
-          { code: "SZ-13", desc: L("Gestionale · anteprima del feed", "Tracker · feed preview"), src: "assets/suarez/anteprima-feed.webp" },
+        { type: "images", layout: "pair", ratio: "4/3", items: [
+          { code: "SZ-13", desc: L("Notion · la pagina di un profilo: anteprima del feed e calendario", "Notion · a profile page: feed preview and calendar"), src: "assets/suarez/anteprima-feed.webp",
+            alt: L("Pagina Notion di Eloderma con l'anteprima del feed Instagram e il calendario di gennaio", "Eloderma's Notion page with the Instagram feed preview and the January calendar") },
           { code: "SZ-14", desc: L("Gestionale · competitor e influencer", "Tracker · competitors and influencers"), src: "assets/suarez/competitor.webp" }
         ] }
       ],
