@@ -13,7 +13,7 @@
       color: "var(--lavender)",
       ink: "var(--mist)",
       cover: { src: "assets/buddyjob/brand/logo.webp", alt: L("Logo BuddyJob", "BuddyJob logo"), fit: "logo" },
-      title: L("Leggere il lavoro. Poi raccontarlo.", "Reading the work. Then telling it."),
+      title: L("Parlare di lavoro senza far venire l'ansia.", "Talking about work without giving anyone anxiety."),
       // dato d'aggancio sotto il titolo della card
       hook: L("3,7M visualizzazioni · 2,6M account raggiunti", "3.7M views · 2.6M accounts reached"),
       desc: L(
@@ -22,15 +22,15 @@
       ),
       link: { href: "https://www.instagram.com/buddyjob_it/", label: "Instagram" },
       skills: ["Content Strategy", "Creative Direction", "Social Media Management", "Graphic Design", "Copywriting", "Video Editing", "Community Management", "Performance Analysis"],
-      question: L("Far crescere una community.<br>E far conoscere un servizio.", "Growing a community.<br>And making a service known."),
+      question: L("Far crescere una community.<br>E vendere consulenze, già che c'eravamo.", "Growing a community.<br>And selling coaching while we were at it."),
       // riga di sintesi sotto il titolo del case study
       meta: L("Content Marketing & Creative Direction · Career development · Team social di due persone",
         "Content Marketing & Creative Direction · Career development · Two-person social team"),
       // copertina del carosello red flags in evidenza nell'hero
       heroImg: { src: "assets/buddyjob/redflags/cover.webp", alt: L("Copertina del carosello 10 frasi che in un ambiente di lavoro sono red flags", "Cover of the carousel 10 phrases that are red flags in a workplace") },
       intro: [
-        L("BuddyJob si occupa di orientamento e consulenza di carriera. Sui social parla a chi il lavoro lo sta cercando, cambiando o semplicemente vivendo: colloqui, stipendi, crescita, dinamiche aziendali.",
-          "BuddyJob works in career guidance and coaching. On social it talks to people who are looking for work, changing it or simply living it: interviews, salaries, growth, office dynamics."),
+        L("BuddyJob si occupa di orientamento e consulenza di carriera. Sui social parla a chi il lavoro lo sta cercando, cambiando o semplicemente vivendo: colloqui, stipendi, crescita, dinamiche aziendali. Temi leggerissimi, insomma.",
+          "BuddyJob works in career guidance and coaching. On social it talks to people who are looking for work, changing it or simply living it: interviews, salaries, growth, office dynamics. Light topics, basically."),
         L("In un team social di due persone ho gestito in autonomia tutto il processo editoriale e creativo, dalla ricerca alla pubblicazione, contribuendo alla direzione creativa della comunicazione.",
           "In a two-person social team I ran the whole editorial and creative process on my own, from research to publishing, and helped shape the creative direction of the brand's communication.")
       ],
@@ -39,8 +39,8 @@
         { type: "text", kicker: L("La sfida", "The challenge"), title: L("Due obiettivi, un solo linguaggio.", "Two goals, one language."), paras: [
           L("Da una parte serviva visibilità: contenuti capaci di intercettare bisogni, conversazioni e trend del lavoro, e di costruire una community coinvolta. Dall'altra bisognava raccontare le consulenze di carriera e trasformare quell'attenzione in interesse per il servizio.",
             "On one side, the brand needed visibility: content that taps into the needs, conversations and trends of working life, and builds an engaged community. On the other, the career coaching had to be explained, turning that attention into interest in the service."),
-          L("Ironia e attualità raggiungono tante persone; un servizio di consulenza chiede fiducia e approfondimento. Il mio lavoro è stato tenere insieme le due cose, con una voce coerente e riconoscibile.",
-            "Irony and current events reach a lot of people; a coaching service asks for trust and depth. My job was to hold the two together, with a voice that stays consistent and recognizable.")
+          L("Ironia e attualità raggiungono tante persone; un servizio di consulenza chiede fiducia e approfondimento. Il mio lavoro è stato tenere insieme le due cose, senza sembrare né un meme ambulante né un manuale delle risorse umane.",
+            "Irony and current events reach a lot of people; a coaching service asks for trust and depth. My job was to hold the two together, without sounding like either a walking meme or an HR handbook.")
         ] },
         { type: "highlight", html: L("Prima farsi notare. <em>Poi farsi scegliere.</em>", "Get noticed first. <em>Then get chosen.</em>") },
 
@@ -86,8 +86,8 @@
 
         /* --- Case 02 · Entertainment & Engagement --- */
         { type: "text", anchor: "case02", kicker: "Case 02 · Entertainment & Engagement", title: L("Non tutti i contenuti devono spiegare qualcosa.", "Not every piece of content has to explain something."), paras: [
-          L("Dopo una settimana di temi densi il feed ha bisogno di respirare. I meme partono da situazioni quotidiane, colloqui, manager, colleghi, e danno alla community qualcosa da mandare subito a qualcuno.",
-            "After a week of dense topics, the feed needs to breathe. The memes start from everyday situations, interviews, managers, colleagues, and give the community something to send to someone straight away.")
+          L("Dopo una settimana di contratti scaduti e potere d'acquisto, il feed ha bisogno di respirare. I meme partono da situazioni quotidiane, colloqui, manager, colleghi, e danno alla community qualcosa da mandare subito a qualcuno.",
+            "After a week of expired contracts and purchasing power, the feed needs to breathe. The memes start from everyday situations, interviews, managers, colleagues, and give the community something to send to someone straight away.")
         ] },
         { type: "gallery", dir: "assets/buddyjob/meme/", items: ["drama", "work", "september"] },
         { type: "stats", small: true, items: [
@@ -147,8 +147,8 @@
 
         /* --- Video e community --- */
         { type: "text", anchor: "community", kicker: L("Video e community", "Video & community"), title: L("Alcune idee hanno bisogno di muoversi.", "Some ideas need to move."), paras: [
-          L("Per i video scrivo lo script, giro e monto. Il criterio è lo stesso dei caroselli: partire da quello che le persone vivono davvero al lavoro, a volte proprio dai loro commenti.",
-            "For video I write the script, shoot and edit. The approach is the same as the carousels: start from what people actually go through at work, sometimes straight from their comments."),
+          L("Per i video scrivo lo script, giro e monto (e a volte ci metto pure la faccia). Il criterio è lo stesso dei caroselli: partire da quello che le persone vivono davvero al lavoro, a volte proprio dai loro commenti.",
+            "For video I write the script, shoot and edit (and sometimes put my own face in it too). The approach is the same as the carousels: start from what people actually go through at work, sometimes straight from their comments."),
           L("Nelle stories la conversazione continua: domande e situazioni di lavoro a cui la community risponde, spesso collegate a un articolo del blog BuddyJob che arriva in DM a chi lo chiede con una keyword.",
             "In Stories the conversation keeps going: questions and work situations the community responds to, often linked to a BuddyJob blog article sent by DM to anyone who asks with a keyword.")
         ] },
@@ -168,9 +168,9 @@
         ] }
       ],
       closing: {
-        title: L("Strategia e creatività,<br>nello stesso processo.", "Strategy and creativity,<br>in the same process."),
-        text: L("Per BuddyJob ho lavorato sulla crescita della community e sulla comunicazione dei servizi, con contenuti pensati per obiettivi diversi. Dalla ricerca alla scrittura, dalla direzione creativa alla grafica e al video, fino alla lettura dei risultati: è questo il modo in cui mi piace lavorare.",
-          "For BuddyJob I worked on both growing the community and communicating the services, with content built for different goals. From research to writing, from creative direction to design and video, all the way to reading the results: that's how I like to work.")
+        title: L("Strategia e creatività,<br>nella stessa tazza.", "Strategy and creativity,<br>in the same mug."),
+        text: L("Per BuddyJob ho lavorato sulla crescita della community e sulla comunicazione dei servizi, con contenuti pensati per obiettivi diversi. Dalla ricerca alla scrittura, dalla direzione creativa alla grafica e al video, fino alla lettura dei risultati: è così che mi piace lavorare. Tutto, e possibilmente bene.",
+          "For BuddyJob I worked on both growing the community and communicating the services, with content built for different goals. From research to writing, from creative direction to design and video, all the way to reading the results: that's how I like to work. All of it, and preferably well.")
       }
     },
     {
@@ -185,18 +185,18 @@
         "Research, content and community management to build a tech voice that's competent, accessible and recognizable."),
       link: { href: "https://www.instagram.com/epicode.official/", label: "Instagram" },
       skills: ["News Research", "Content Ideation", "Copywriting", "Editorial Design", "Publishing", "Community Management"],
-      question: L("Come racconti il tech se non è il tuo settore?", "How do you talk about tech when it's not your field?"),
+      question: L("Come racconti il tech quando fino a ieri pensavi che Python fosse un serpente?", "How do you talk about tech when, until yesterday, you thought Python was a snake?"),
       intro: [
         L("Ho collaborato con il team marketing di EPICODE, realtà EdTech specializzata nella formazione tech, contribuendo alla comunicazione social del brand.",
           "I worked with the marketing team at EPICODE, an EdTech company specializing in tech education, contributing to the brand's social communication."),
-        L("Il tech non era il mio settore: per questo ogni contenuto partiva dalla ricerca. Newsletter verticali, fonti di settore e confronto con il team mi servivano per capire prima di raccontare, e per trasformare temi spesso tecnici in contenuti comprensibili e attuali.",
-          "Tech wasn't my field, so every piece of content started with research. Vertical newsletters, industry sources and back-and-forth with the team helped me understand before explaining, and turn often-technical topics into content that was clear and current."),
+        L("Il tech non era il mio settore (eufemismo): per questo ogni contenuto partiva dalla ricerca. Newsletter verticali, fonti di settore e confronto con il team mi servivano per capire prima di raccontare, e per trasformare temi spesso tecnici in contenuti comprensibili e attuali.",
+          "Tech wasn't my field (understatement), so every piece of content started with research. Vertical newsletters, industry sources and back-and-forth with the team helped me understand before explaining, and turn often-technical topics into content that was clear and current."),
         L("Mi sono occupata dell'ideazione e produzione di contenuti per Instagram, tra caroselli, reel, stories interattive e format dedicati alla community. Ho lavorato sia su contenuti educational e di intrattenimento, sia sulla promozione di corsi, Master e Bachelor, adattando linguaggio, copy e visual ai diversi obiettivi di comunicazione.",
           "I came up with and produced content for Instagram: carousels, reels, interactive stories and community formats. I worked on educational and entertainment content as well as the promotion of courses, Master's and Bachelor's programs, adapting language, copy and visuals to each communication goal."),
         L("Ho seguito anche la gestione della community, soprattutto sui contenuti ADV, dove commenti, dubbi e obiezioni diventano parte del rapporto tra brand e pubblico. E ho contribuito al montaggio e all'adattamento dei video e alla valorizzazione delle testimonianze degli studenti, sempre in coerenza con l'identità visiva e il tone of voice del brand.",
           "I also handled community management, especially on ad content, where comments, doubts and objections become part of the relationship between brand and audience. And I helped edit and adapt videos and bring student testimonials to the fore, always in line with the brand's visual identity and tone of voice."),
-        L("La direzione editoriale, sviluppata insieme al team, ruotava intorno a un concetto preciso: lo “zio tech”. Qualcuno che il settore lo conosce, ma te lo racconta senza mettersi in cattedra.",
-          "The editorial direction, developed with the team, revolved around one precise idea: the “tech uncle”. Someone who knows the field but explains it to you without lecturing.")
+        L("La direzione editoriale, sviluppata insieme al team, ruotava intorno a un concetto preciso: lo “zio tech”. Qualcuno che il settore lo conosce, ma te lo racconta senza mettersi in cattedra e senza dirti “ai miei tempi”.",
+          "The editorial direction, developed with the team, revolved around one precise idea: the “tech uncle”. Someone who knows the field but explains it to you without lecturing, and without saying “back in my day”.")
       ],
       blocks: [
         { type: "highlight", html: L("Non dovevo sapere tutto. <em>Dovevo sapere dove cercare, cosa verificare e come renderlo comprensibile.</em>",
@@ -507,8 +507,8 @@
           "At Sinapss I worked on producing and developing social content for very different clients, with a particular focus on video."),
         L("Partivo dagli obiettivi di comunicazione per costruire le shooting list e trasformarli in sequenze visive coerenti con il linguaggio del brand. Seguivo poi direttamente riprese, inquadrature e montaggio finale.",
           "I started from communication goals to build shot lists and turn them into visual sequences consistent with the brand's language. I then handled filming, framing and final editing directly."),
-        L("In alcuni progetti sono stata anche davanti alla camera, quando serviva una presenza più diretta e spontanea nel contenuto.",
-          "On some projects I was also in front of the camera, when a more direct and spontaneous presence was needed in the content.")
+        L("In alcuni progetti sono stata anche davanti alla camera, quando serviva una presenza più diretta e spontanea nel contenuto. Nessun Oscar, ma tanta naturalezza.",
+          "On some projects I was also in front of the camera, when a more direct and spontaneous presence was needed in the content. No Oscar, but plenty of natural charm.")
       ],
       blocks: [
         { type: "list", kicker: L("Dal brief al video finito", "From brief to finished video"), items: [
@@ -678,7 +678,7 @@
       closing: {
         title: L("Prima capire cosa rende un professionista diverso.<br>Poi trovare il modo di farlo percepire.",
           "First understand what makes a professional different.<br>Then find a way to make it felt."),
-        text: L("La strategia funziona davvero quando riesce a diventare contenuto.", "Strategy really works when it manages to become content.")
+        text: L("La strategia funziona davvero quando riesce a diventare contenuto. Altrimenti resta un bellissimo PDF.", "Strategy really works when it manages to become content. Otherwise it's just a beautiful PDF.")
       }
     },
     {
@@ -705,8 +705,8 @@
         { type: "text", title: L("Fresco, ma con la K.", "Fresh, but with a K."), paras: [
           L("Il naming doveva essere breve, facile da ricordare, internazionale, giovane e coerente con un prodotto digitale legato al cibo.",
             "The name had to be short, easy to remember, international, young and consistent with a digital product tied to food."),
-          L("Il nome richiama immediatamente il concetto di freschezza, mentre la K lo rende più distintivo, contemporaneo e riconoscibile.",
-            "The name immediately evokes freshness, while the K makes it more distinctive, contemporary and recognizable.")
+          L("Il nome richiama immediatamente il concetto di freschezza, mentre la K lo rende più distintivo, contemporaneo e riconoscibile (e sì, anche un po' più cool).",
+            "The name immediately evokes freshness, while the K makes it more distinctive, contemporary and recognizable (and yes, a little cooler too).")
         ] },
         { type: "highlight", html: "KEEP IT <em>FRESKO.</em>" },
         { type: "gallery", bare: true, dir: "assets/fresko/", items: ["wordmark", "mascot"] },
