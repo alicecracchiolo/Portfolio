@@ -120,8 +120,8 @@
             "The coaching content starts from real struggles: growth that stalls, a difficult relationship with a manager, a career change. Only then comes the role of coaching, told in a way that feels genuine and consistent with the rest of the profile.")
         ] },
         { type: "images", layout: "trio", ratio: "4/5", items: [
-          { code: "BJ-04", desc: L("«Mi candido da mesi, ma non mi chiama nessuno.»", "“I've been applying for months, but nobody calls me back.”"), src: "assets/buddyjob/servizi/BJ-04.webp",
-            alt: L("Carosello: «Mi candido da mesi, ma non mi chiama nessuno.»", "Carousel: “I've been applying for months, but nobody calls me back.”") },
+          { code: "BJ-04", desc: L("“Mi candido da mesi, ma non mi chiama nessuno.”", "“I've been applying for months, but nobody calls me back.”"), src: "assets/buddyjob/servizi/BJ-04.webp",
+            alt: L("Carosello: “Mi candido da mesi, ma non mi chiama nessuno.”", "Carousel: “I've been applying for months, but nobody calls me back.”") },
           { code: "BJ-05", desc: L("Cosa facciamo in consulenza quando dici “So solo che così non posso continuare”", "What we do in coaching when you say “I just know I can't go on like this”"), src: "assets/buddyjob/servizi/BJ-05.webp",
             alt: L("Carosello: Cosa facciamo in consulenza quando dici “So solo che così non posso continuare”", "Carousel: What we do in coaching when you say “I just know I can't go on like this”") },
           { code: "BJ-06", desc: L("In quali momenti ti senti bravo nel tuo lavoro?", "When do you feel good at your job?"), src: "assets/buddyjob/servizi/BJ-06.webp",
@@ -272,81 +272,97 @@
       color: "var(--mist-3)",
       ink: "var(--graphite)",
       cover: { src: "assets/suarez/cover.webp", alt: L("Logo Suarez Company", "Suarez Company logo"), fit: "photo" },
-      title: L("Cinque profili, cinque voci.", "Five profiles, five voices."),
-      hook: L("15 ordini e-commerce dalla prima campagna di Black Friday", "15 online orders from the first Black Friday campaign"),
-      desc: L("Strategia, contenuti e organizzazione per i profili di Eloderma, Nanì, Sweet Home, Sweet Car e Mhuar Parfum.",
-        "Strategy, content and organization for the Eloderma, Nanì, Sweet Home, Sweet Car and Mhuar Parfum profiles."),
+      title: L("Cinque brand, una sedia sola.", "Five brands, one chair."),
+      hook: L("5 brand, 1 persona: strategia, grafica, video e ADV", "5 brands, 1 person: strategy, design, video and ads"),
+      desc: L("Da novembre racconto cinque brand di Suarez Company, dalla cura della casa ai profumi luxury: dal brainstorming al montaggio, senza cambiare sedia.",
+        "Since November I've been telling the stories of five Suarez Company brands, from home care to luxury fragrances: from brainstorming to editing, without changing chairs."),
       secondary: L("Social Media Strategist · da novembre 2026", "Social Media Strategist · since November 2026"),
+      link: { href: "https://www.suarezcompany.it/", label: "Suarez Company" },
       skills: ["Social Media Strategy", "Content Strategy", "Brand Positioning", "Graphic Design", "Video", "Influencer Marketing", "AI & Automation", "Email Marketing", "LinkedIn B2B", "Workflow Design"],
-      question: L("Come racconti cinque brand diversi senza perderne nessuno?", "How do you tell five different brands' stories without losing any of them?"),
+      question: L("Cinque brand, una persona sola.<br>Cosa potrebbe mai andare storto?", "Five brands, one person.<br>What could possibly go wrong?"),
       meta: L("Social Media Strategist · Suarez Company · da novembre 2026 · Eloderma, Nanì, Sweet Home, Sweet Car, Mhuar Parfum",
         "Social Media Strategist · Suarez Company · since November 2026 · Eloderma, Nanì, Sweet Home, Sweet Car, Mhuar Parfum"),
       intro: [
-        L("A novembre sono entrata in Suarez Company come Social Media Strategist, con cinque profili da seguire: brand diversi per prodotti, pubblico e personalità.",
-          "In November I joined Suarez Company as Social Media Strategist, with five profiles to look after: brands that differ in products, audience and personality."),
-        L("Da subito, due domande: come raccontare ognuno, e come tenerli tutti in ordine.",
-          "Two questions from day one: how to tell each one's story, and how to keep them all in order.")
+        L("A novembre sono entrata in Suarez Company come Social Media Strategist. In dotazione: cinque brand, cinque personalità e nessun libretto di istruzioni.",
+          "In November I joined Suarez Company as Social Media Strategist. Standard equipment: five brands, five personalities and no instruction manual."),
+        L("Da subito, due domande: come dare a ognuno la sua voce, e come non perdere il filo (né la testa).",
+          "Two questions from day one: how to give each one its own voice, and how not to lose the thread (or my mind).")
       ],
       blocks: [
-        /* --- Da sola, dall'idea alla pubblicazione --- */
-        { type: "text", kicker: L("Come lavoro", "How I work"), title: L("Dall'idea alla pubblicazione, da sola.", "From idea to publishing, on my own."), paras: [
-          L("Lavoro praticamente da sola: dalla strategia alle grafiche, fino ai video. Per tenere il ritmo di cinque profili uso molto l'intelligenza artificiale e sto costruendo automazioni che mi fanno risparmiare tempo.",
-            "I work almost entirely on my own: from strategy to graphics to video. To keep up with five profiles I rely heavily on AI, and I'm building automations that save me time.")
+        /* --- In numeri --- */
+        { type: "stats", kicker: L("Il lavoro in numeri", "The work in numbers"), items: [
+          [5, "", L("brand", "brands")],
+          [1, "", L("persona, cioè io", "person, meaning me")],
+          [4, "", L("canali: Instagram, ADV, email, LinkedIn", "channels: Instagram, ads, email, LinkedIn")],
+          [4, "", L("post a settimana per profilo, più le stories", "posts a week per profile, plus stories"), L("erano 3", "up from 3")],
+          // in evidenza: il primo risultato concreto
+          [15, "", L("ordini e-commerce dal primo Black Friday", "online orders from the first Black Friday"), "", true]
         ] },
-        { type: "list", kicker: L("Oltre ai social", "Beyond social"), items: [
-          ["Email marketing", L("Automazione delle comunicazioni email, in sviluppo.", "Automated email communication, in development.")],
-          ["LinkedIn", L("Comunicazione B2B, in particolare per Mhuar.", "B2B communication, especially for Mhuar.")]
+
+        /* --- Come lavoro --- */
+        { type: "text", kicker: L("Come lavoro", "How I work"), title: L("Dal brainstorming al montaggio, senza cambiare sedia.", "From brainstorming to editing, without changing chairs."), paras: [
+          L("Strategia, grafiche, video e copy: lavoro praticamente da sola. Per stare dietro a cinque brand uso molto l'intelligenza artificiale e sto costruendo automazioni che mi fanno risparmiare tempo (e qualche caffè). Il piano editoriale di gennaio è già pronto.",
+            "Strategy, graphics, video and copy: I work almost entirely on my own. To keep up with five brands I rely heavily on AI, and I'm building automations that save me time (and a few coffees). January's editorial plan is already done.")
+        ] },
+        { type: "list", kicker: L("Cosa seguo", "What I handle"), items: [
+          [L("Strategia", "Strategy"), L("Posizionamento, tono di voce e piano editoriale per ogni brand.", "Positioning, tone of voice and editorial plan for every brand.")],
+          [L("Contenuti", "Content"), L("Grafiche, caroselli, reel e copy, dall'idea alla pubblicazione.", "Graphics, carousels, reels and copy, from idea to publishing.")],
+          [L("Campagne ADV", "Ad campaigns"), L("A partire dal Black Friday, per portare vendite sull'e-commerce.", "Starting with Black Friday, to drive sales to the online store.")],
+          [L("Influencer marketing", "Influencer marketing"), L("Invii, collaborazioni e, per Mhuar, anche le fiere di settore.", "Product seeding, collaborations and, for Mhuar, trade fairs too.")],
+          [L("Email marketing", "Email marketing"), L("Un'automazione per le comunicazioni email, in sviluppo.", "An automation for email communication, in development.")],
+          [L("LinkedIn", "LinkedIn"), L("La parte B2B, soprattutto per Mhuar.", "The B2B side, especially for Mhuar.")],
+          [L("Sistema di lavoro", "Workflow"), L("Notion e un gestionale costruito con Claude, per tenere tutto in ordine.", "Notion and a tracker built with Claude, to keep everything in order.")]
         ] },
 
         /* --- Black Friday: il primo obiettivo --- */
         { type: "text", kicker: L("Il primo obiettivo", "The first goal"), title: L("Portare le persone sull'e-commerce.", "Bringing people to the online store."), paras: [
-          L("I prodotti Suarez si trovano nella grande distribuzione, ma c'è anche un e-commerce, e l'obiettivo che mi è stato dato fin dal primo giorno era far crescere le vendite lì. Sono arrivata a ridosso del Black Friday: ho lanciato subito una campagna su tutti i profili.",
-            "Suarez products are sold in large retail chains, but there's also an online store, and the goal I was given from day one was to grow sales there. I arrived right before Black Friday, so I launched a campaign across all profiles straight away.")
+          L("I prodotti Suarez si trovano nella grande distribuzione, ma c'è anche un e-commerce, e l'obiettivo che mi è stato dato fin dal primo giorno era far crescere le vendite lì. Sono arrivata a ridosso del Black Friday, che è un po' come entrare in cucina con il forno già acceso: ho lanciato subito una campagna su tutti i profili.",
+            "Suarez products are sold in large retail chains, but there's also an online store, and from day one my goal was to grow sales there. I arrived right before Black Friday, which is a bit like walking into a kitchen with the oven already on: I launched a campaign across all profiles straight away.")
         ] },
         { type: "highlight", html: L("Lanciata venerdì 27 novembre e sponsorizzata per poco tempo: <em>15 ordini sull'e-commerce.</em>",
           "Launched on Friday, November 27 and promoted for just a short time: <em>15 orders on the online store.</em>") },
 
         /* --- I profili: una strategia per ognuno --- */
         { type: "text", kicker: L("I profili", "The profiles"), title: L("Una strategia per ogni profilo.", "A strategy for every profile."), paras: [
-          L("Prima di pubblicare ho deciso come raccontare ogni brand: cosa dire, con che tono, con quale linguaggio visivo. Una regola vale per tutti: meno prodotti, raccontati meglio.",
-            "Before publishing anything, I decided how to tell each brand's story: what to say, in what tone, with what visual language. One rule applies to all of them: fewer products, told better.")
+          L("Cinque brand, cinque caratteri diversi: prima di pubblicare ho deciso per ognuno cosa dire, con che tono e con quale linguaggio visivo. E una regola per tutti: meno prodotti, raccontati meglio.",
+            "Five brands, five different characters: before publishing anything, I decided what each one should say, in what tone and with what visual language. And one rule for all of them: fewer products, told better.")
         ] },
-                { type: "text", title: "Eloderma", paras: [
-          L("Quando sono arrivata, il feed di Eloderma era un insieme di prodotti senza una linea: tante referenze, ognuna con grafiche e un mondo visivo diverso. Le ho raccolte in sottogruppi, con sei post ciascuno: le creme corpo, bagnoschiuma e shampoo di Eloderma Classic, la linea professionale Eloderma by ProViv. In mezzo, i post di Natale.",
-            "When I arrived, Eloderma's feed was a mix of products with no direction: lots of items, each with its own graphics and visual world. I grouped them into sub-ranges with six posts each: the body creams, the Eloderma Classic shower gels and shampoos, and the professional Eloderma by ProViv line. In between, the Christmas posts."),
-          L("Il tono è quello di una mamma per amica: caldo e familiare, come quando chiedi un consiglio a casa. «La mamma aveva ragione: la crema corpo va messa sempre.» La linea shower per uomo parla con la stessa vicinanza.",
-            "The tone is that of a mom who's also your best friend: warm and familiar, like asking for advice at home. “Mom was right: you should always put on body cream.” The men's shower line speaks with the same closeness."),
+        { type: "text", title: L("Eloderma", "Eloderma"), paras: [
+          L("Quando sono arrivata, il feed era un insieme di prodotti senza una linea, ognuno con la sua grafica e il suo mondo: un po' come l'armadietto del bagno dopo un trasloco. Li ho raccolti in sottogruppi, con sei post ciascuno: le creme corpo, bagnoschiuma e shampoo di Eloderma Classic, la linea professionale Eloderma by ProViv. In mezzo, il Natale.",
+            "When I arrived, the feed was a mix of products with no direction, each with its own graphics and world: a bit like a bathroom cabinet after a move. I grouped them into sub-ranges with six posts each: the body creams, the Eloderma Classic shower gels and shampoos, and the professional Eloderma by ProViv line. In between, Christmas."),
+          L("Il tono è quello di una mamma per amica, caldo e familiare. “La mamma aveva ragione: la crema corpo va messa sempre.” La linea shower per uomo parla con la stessa vicinanza.",
+            "The tone is that of a mom who's also your best friend, warm and familiar. “Mom was right: you should always put on body cream.” The men's shower line speaks with the same closeness."),
           '<a class="cb-link" href="https://www.instagram.com/eloderma.cleanser/" target="_blank" rel="noopener noreferrer" data-cursor="apri">@eloderma.cleanser ↗</a>'
         ] },
         { type: "list", kicker: L("Non solo prodotto", "Not just product"), items: [
           [L("Informativi", "Informative"), L("Come prendersi cura dei capelli, come si usa un prodotto e a cosa serve.", "How to care for your hair, how to use a product and what it's for.")],
-          [L("Relatable", "Relatable"), L("Post pensati per essere condivisi, come i buoni propositi per il 2027: farsi la doccia con calma.", "Posts made to be shared, like the 2027 resolutions: take your time in the shower.")],
+          [L("Relatable", "Relatable"), L("Post da mandare a qualcuno, come i buoni propositi per il 2027: farsi la doccia con calma.", "Posts to send to someone, like the 2027 resolutions: take your time in the shower.")],
           [L("Estetici", "Aesthetic"), L("Immagini più curate, che fanno respirare il feed.", "More polished images that let the feed breathe.")]
         ] },
         { type: "images", layout: "pair", ratio: "4/7", items: [
           { code: "SZ-01", desc: L("Eloderma · feed prima", "Eloderma · feed before"), caption: L("Prima", "Before"), src: "assets/suarez/eloderma-prima.webp" },
           { code: "SZ-02", desc: L("Eloderma · feed dopo", "Eloderma · feed after"), caption: L("Dopo", "After"), src: "assets/suarez/eloderma-dopo.webp" }
         ] },
-                { type: "text", title: "Nanì", paras: [
-          L("Nanì l'ho portato verso un'identità più giovane e bubbly: tanto rosa, un'estetica un po' brat, un tono simpatico. È un brand economico, e proprio per questo può parlare a tutti, dai 15 ai 60 anni.",
-            "I took Nanì toward a younger, bubblier identity: lots of pink, a slightly brat aesthetic, a playful tone. It's an affordable brand, and that's exactly why it can speak to everyone, from 15 to 60."),
-          L("Ora il focus è la collezione di Natale: poche fragranze invece di tutto il catalogo, raccontate alternando video e grafiche pop, divertenti ed emozionali.",
-            "Right now the focus is the Christmas collection: a few fragrances instead of the whole range, told through a mix of videos and pop graphics that are fun and emotional."),
-          L("Per il lancio è partito anche l'influencer marketing: abbiamo inviato i prodotti a diversi influencer e la risposta è stata molto positiva, tra richieste di collaborazione e clienti che raccontano di trovarsi bene.",
-            "Influencer marketing kicked off for the launch too: we sent products to a number of influencers and the response has been very positive, from collaboration requests to customers saying how much they like the products."),
+        { type: "text", title: L("Nanì", "Nanì"), paras: [
+          L("Nanì profuma di dolci, e il feed doveva farlo capire al primo scroll. L'ho portato verso un'identità più giovane e bubbly: tanto rosa, un'estetica un po' brat, un tono simpatico. È un brand economico, e proprio per questo può parlare a tutti, dai 15 ai 60 anni.",
+            "Nanì smells like dessert, and the feed had to say so at first scroll. I took it toward a younger, bubblier identity: lots of pink, a slightly brat aesthetic, a playful tone. It's an affordable brand, and that's exactly why it can speak to everyone, from 15 to 60."),
+          L("Per Natale, niente catalogo completo: poche fragranze, raccontate tra video e grafiche pop, divertenti ed emozionali.",
+            "For Christmas, no full catalog: just a few fragrances, told through videos and pop graphics that are fun and emotional."),
+          L("Intanto è partito l'influencer marketing: prodotti inviati, tanti commenti positivi e persone che chiedono di collaborare. Piace, e si vede.",
+            "Meanwhile influencer marketing kicked off: products sent, lots of positive comments and people asking to collaborate. People like it, and it shows."),
           '<a class="cb-link" href="https://www.instagram.com/nani_bysuarezcompany/" target="_blank" rel="noopener noreferrer" data-cursor="apri">@nani_bysuarezcompany ↗</a>'
         ] },
         { type: "images", layout: "pair", ratio: "4/7", items: [
           { code: "SZ-03", desc: L("Nanì · feed prima", "Nanì · feed before"), caption: L("Prima", "Before"), src: "assets/suarez/nani-prima.webp" },
           { code: "SZ-04", desc: L("Nanì · feed dopo", "Nanì · feed after"), caption: L("Dopo", "After"), src: "assets/suarez/nani-dopo.webp" }
         ] },
-                { type: "text", title: "Sweet Home", paras: [
-          L("Sweet Home parla di cura della casa e del bucato. Il mio obiettivo è far capire che il layering non si fa solo con crema corpo e profumo, ma anche con i detersivi che usi.",
-            "Sweet Home is about caring for your home and your laundry. My goal is to show that layering isn't just about body cream and perfume, but also about the detergents you use."),
-          L("Per il calendario dell'avvento ho distribuito le promo su una decina di giorni, alternandole con stories interattive e consigli per la casa. I primi post erano centrati sul prodotto, con qualche consiglio pratico; poi il feed è passato a un'estetica più editoriale, pulita, che richiamasse le profumazioni.",
-            "For the advent calendar I spread the promos over about ten days, alternating them with interactive stories and home tips. The first posts focused on the product, with a few practical tips; then the feed moved to a cleaner, more editorial look that evokes the fragrances."),
-          L("Da qui in avanti l'idea è dare sempre qualcosa di utile: una gift guide per Natale, i consigli per lavare il maglione preferito a Capodanno. Il prodotto si trova anche sugli scaffali; il profilo serve a costruire fiducia.",
-            "From here on, the idea is to always offer something useful: a gift guide for Christmas, tips on washing your favorite sweater for New Year's. The product is on the shelves anyway; the profile is there to build trust."),
+        { type: "text", title: L("Sweet Home", "Sweet Home"), paras: [
+          L("Sweet Home parla di casa e bucato, e ha una missione: convincerti che il layering non si fa solo con crema e profumo, ma anche con il detersivo.",
+            "Sweet Home is about home and laundry, and it's on a mission: to convince you that layering isn't just about body cream and perfume, but detergent too."),
+          L("Per il calendario dell'avvento ho distribuito le promo su una decina di giorni, alternandole a stories interattive e consigli per la casa. Poi il feed ha cambiato look: più editoriale, più pulito, “profumato” anche solo a guardarlo.",
+            "For the advent calendar I spread the promos over about ten days, alternating them with interactive stories and home tips. Then the feed got a new look: more editorial, cleaner, “fragrant” just to look at."),
+          L("Da qui in avanti, sempre qualcosa di utile: una gift guide per Natale, come salvare il maglione preferito dopo le feste. Il prodotto è già sugli scaffali; il profilo serve a costruire fiducia.",
+            "From here on, always something useful: a gift guide for Christmas, how to save your favorite sweater after the holidays. The product is already on the shelves; the profile is there to build trust."),
           '<a class="cb-link" href="https://www.instagram.com/sweethome_bysuarezcompany/" target="_blank" rel="noopener noreferrer" data-cursor="apri">@sweethome_bysuarezcompany ↗</a>'
         ] },
         { type: "highlight", html: L("Non voglio che lo compri perché è il più economico sullo scaffale. <em>Voglio che lo compri perché sappiamo il fatto nostro.</em>",
@@ -355,13 +371,13 @@
           { code: "SZ-05", desc: L("Sweet Home · feed prima", "Sweet Home · feed before"), caption: L("Prima", "Before"), src: "assets/suarez/sweet-home-prima.webp" },
           { code: "SZ-06", desc: L("Sweet Home · feed dopo", "Sweet Home · feed after"), caption: L("Dopo", "After"), src: "assets/suarez/sweet-home-dopo.webp" }
         ] },
-                { type: "text", title: "Sweet Car", paras: [
-          L("È il profilo su cui pubblichiamo meno, ma per me ha molto potenziale. Il protagonista è Bubu, l'orsacchiotto che profuma la tua macchina: il mio obiettivo è farlo diventare il compagno di viaggio ufficiale dei travel blogger.",
-            "It's the profile we post on least, but I think it has a lot of potential. The star is Bubu, the little teddy bear that makes your car smell good: my goal is to make him the official travel buddy of travel bloggers."),
-          L("Così Bubu ha iniziato a parlare: vuole essere tuo amico, il tuo compagno di avventure. Nel feed sono arrivati elementi più simpatici, non solo il personaggio dentro l'auto, e reel pensati per costruire il suo immaginario. Per Natale il focus è sulla capsule collection, che esce solo in questo periodo.",
-            "So Bubu started talking: he wants to be your friend, your adventure buddy. The feed got more playful touches, not just the character inside the car, plus reels designed to build his world. For Christmas the focus is on the capsule collection, which is only out for the season."),
-          L("Il passo successivo è la community: è lì che vedo lo spazio più grande per crescere.",
-            "The next step is the community: that's where I see the most room to grow."),
+        { type: "text", title: L("Sweet Car", "Sweet Car"), paras: [
+          L("È il profilo su cui pubblichiamo meno, ma ha un asso nella manica: Bubu, l'orsacchiotto che profuma la tua macchina. Il mio obiettivo? Farlo diventare il compagno di viaggio ufficiale dei travel blogger.",
+            "It's the profile we post on least, but it has an ace up its sleeve: Bubu, the little teddy bear that makes your car smell good. My goal? To make him the official travel buddy of travel bloggers."),
+          L("Così Bubu ha iniziato a parlare: vuole essere tuo amico e il tuo copilota. Nel feed sono arrivati elementi più simpatici e reel per costruire il suo mondo; per Natale, la capsule collection che dura solo una stagione.",
+            "So Bubu started talking: he wants to be your friend and your co-pilot. The feed got more playful touches and reels to build his world; for Christmas, the capsule collection that only lasts one season."),
+          L("Prossima tappa: la community. È lì che vedo più strada da fare (e Bubu è già in macchina).",
+            "Next stop: the community. That's where I see the most road ahead (and Bubu is already in the car)."),
           '<a class="cb-link" href="https://www.instagram.com/sweetcar_bysuarezcompany/" target="_blank" rel="noopener noreferrer" data-cursor="apri">@sweetcar_bysuarezcompany ↗</a>'
         ] },
         { type: "images", layout: "pair", ratio: "4/7", items: [
@@ -376,8 +392,8 @@
 
         /* --- Il sistema --- */
         { type: "text", kicker: L("Il sistema", "The system"), title: L("Cinque profili, un posto solo dove guardare.", "Five profiles, one place to look."), paras: [
-          L("Con cinque profili e più reparti coinvolti, serviva un modo per tenere tutto ordinato e visibile prima della pubblicazione. Così ho costruito un gestionale dei contenuti con Claude e un sistema di pagine su Notion.",
-            "With five profiles and several departments involved, I needed a way to keep everything organized and visible before publishing. So I built a content management tool with Claude and a system of pages in Notion.")
+          L("Cinque brand, più reparti coinvolti ed etichette che cambiano di continuo: serviva un posto dove tutto fosse in ordine prima di uscire. Così ho costruito un gestionale con Claude e un sistema di pagine su Notion.",
+            "Five brands, several departments involved and labels that keep changing: I needed one place where everything was in order before going live. So I built a tracker with Claude and a system of pages in Notion.")
         ] },
         { type: "list", items: [
           [L("Gestionale dei contenuti", "Content tracker"), L("Ogni contenuto creato è tracciato, ordinato e facile da ritrovare per chiunque debba vederlo prima della pubblicazione.", "Every piece of content is tracked, organized and easy to find for anyone who needs to see it before it goes live.")],
@@ -386,15 +402,15 @@
           [L("Competitor e influencer", "Competitors & influencers"), L("Il monitoraggio di competitor e influencer è raccolto nello stesso posto.", "Competitor and influencer monitoring lives in the same place.")],
           [L("Aperto agli altri reparti", "Open to other teams"), L("Gli altri reparti vedono cosa sto preparando e possono lasciare commenti prima della pubblicazione.", "Other departments can see what I'm preparing and leave comments before anything is published.")]
         ] },
-        { type: "highlight", html: L("In un settore dove etichette e prodotti cambiano di continuo, <em>il controllo prima della pubblicazione fa la differenza.</em>",
-          "In an industry where labels and products change all the time, <em>checking before publishing makes all the difference.</em>") },
-        // TODO: screenshot competitor e influencer (SZ-14)
+        { type: "highlight", html: L("Quando etichette e prodotti cambiano di continuo, <em>controllare prima di pubblicare salva la giornata.</em>",
+          "When labels and products keep changing, <em>checking before publishing saves the day.</em>") },
         { type: "images", layout: "pair", ratio: "5/4", items: [
           { code: "SZ-11", desc: L("Notion · la pagina principale: profili, oggi, questa settimana", "Notion · the main page: profiles, today, this week"), src: "assets/suarez/notion-profilo.webp",
             alt: L("Pagina Notion Suarezcompany con i cinque profili e i contenuti di oggi e della settimana", "Suarezcompany Notion page with the five profiles and today's and this week's content") },
           { code: "SZ-12", desc: L("Notion · i contenuti in uscita nei prossimi 7 giorni", "Notion · content going out in the next 7 days"), src: "assets/suarez/notion-calendario.webp",
             alt: L("Bacheca Notion dei contenuti in uscita nei prossimi 7 giorni, divisi per profilo", "Notion board of content going out in the next 7 days, grouped by profile") }
         ] },
+        // TODO: screenshot competitor e influencer (SZ-14)
         { type: "images", layout: "pair", ratio: "4/3", items: [
           { code: "SZ-13", desc: L("Notion · la pagina di un profilo: anteprima del feed e calendario", "Notion · a profile page: feed preview and calendar"), src: "assets/suarez/anteprima-feed.webp",
             alt: L("Pagina Notion di Eloderma con l'anteprima del feed Instagram e il calendario di gennaio", "Eloderma's Notion page with the Instagram feed preview and the January calendar") },
@@ -402,9 +418,9 @@
         ] }
       ],
       closing: {
-        title: L("Lavoro in corso.<br>I risultati arriveranno.", "Work in progress.<br>Results are on the way."),
-        text: L("Ho iniziato a novembre: oltre al primo risultato del Black Friday, per ora posso mostrare le scelte e il sistema che le tiene insieme. Gli altri numeri li aggiungerò qui appena ci saranno.",
-          "I started in November: besides the first Black Friday result, for now I can show the choices and the system that holds them together. I'll add the other numbers here as soon as they're in.")
+        title: L("Lavoro in corso.<br>Anche il caffè.", "Work in progress.<br>So is the coffee."),
+        text: L("Ho iniziato a novembre: per ora posso mostrare le scelte, il sistema che le tiene insieme e il primo risultato del Black Friday. Gli altri numeri arriveranno, promesso.",
+          "I started in November: for now I can show the choices, the system that holds them together and the first Black Friday result. The other numbers are coming, promise.")
       }
     },
     /* Mhuar: la linea luxury di Suarez, seguita da novembre 2026. Le immagini usano il segnaposto (ph). */
